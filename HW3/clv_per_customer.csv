@@ -1,0 +1,1001 @@
+ID,region,tenure,age,marital,address,income,ed,retire,gender,voice,internet,forward,custcat,churn,CLV,CLV_existing,p_churn_12m,age_group,income_group
+1,Zone 2,13,44,Married,9,64,College degree,No,Male,No,No,Yes,Basic service,1,26556.003338927112,0.0,,41-50,Q3
+2,Zone 3,11,33,Married,7,136,Post-undergraduate degree,No,Male,Yes,No,Yes,Total service,1,26699.18433993085,0.0,,31-40,Q4 (high)
+3,Zone 3,68,52,Married,24,116,Did not complete high school,No,Female,No,No,No,Plus service,0,28322.625678232613,27927.483960809837,0.016694629690988116,51+,Q4 (high)
+4,Zone 2,33,33,Unmarried,12,33,High school degree,No,Female,No,No,No,Basic service,1,24005.520724225848,0.0,,31-40,Q2
+5,Zone 2,23,30,Married,9,30,Did not complete high school,No,Male,No,No,Yes,Plus service,0,27209.506133834482,26321.250360238773,0.07386394954562403,<=30,Q2
+6,Zone 2,41,39,Unmarried,17,78,High school degree,No,Female,No,No,No,Plus service,0,27562.166448325952,26734.992081525997,0.0591609948399372,31-40,Q3
+7,Zone 3,45,22,Married,2,19,High school degree,No,Female,No,Yes,No,E-service,1,23019.865929427797,0.0,,<=30,Q1 (low)
+8,Zone 2,38,35,Unmarried,5,76,High school degree,No,Male,Yes,Yes,Yes,Total service,0,21230.91304838624,23123.34139778541,0.19336106603682135,31-40,Q3
+9,Zone 3,45,59,Married,7,166,College degree,No,Male,No,No,Yes,Plus service,0,28184.72447189558,27629.28553219419,0.027125054281976535,51+,Q4 (high)
+10,Zone 1,68,41,Married,21,72,Did not complete high school,No,Male,No,No,No,E-service,0,28238.528997598256,27708.138010385115,0.024449115887588135,41-50,Q3
+11,Zone 2,5,33,Unmarried,10,125,College degree,No,Female,No,Yes,No,Basic service,1,18554.914595935716,0.0,,31-40,Q4 (high)
+12,Zone 3,7,35,Unmarried,14,80,High school degree,No,Female,Yes,No,Yes,Plus service,0,25985.652314229865,25157.05511305807,0.11560192921557355,31-40,Q3
+13,Zone 1,41,38,Married,8,37,High school degree,No,Female,No,No,No,Basic service,0,25803.199736972885,25347.76632169209,0.109927636259052,31-40,Q2
+14,Zone 2,57,54,Married,30,115,College degree,No,Female,Yes,Yes,Yes,Total service,1,28008.083907259213,0.0,,51+,Q4 (high)
+15,Zone 2,9,46,Unmarried,3,25,Did not complete high school,No,Female,No,No,No,Basic service,0,24422.12455139831,23573.165104810883,0.17605280017832048,41-50,Q1 (low)
+16,Zone 1,29,38,Married,12,75,Post-undergraduate degree,No,Male,No,Yes,No,E-service,0,26777.174160608745,25905.488438259075,0.08926179700409154,31-40,Q3
+17,Zone 3,60,57,Unmarried,38,162,High school degree,No,Male,No,No,Yes,Plus service,0,28367.49365505733,28109.950022742447,0.010262520504344286,51+,Q4 (high)
+18,Zone 3,34,48,Unmarried,3,49,High school degree,No,Female,No,No,Yes,Plus service,0,27133.960802218182,26270.307048893323,0.07597276567902433,41-50,Q3
+19,Zone 2,1,24,Unmarried,3,20,Did not complete high school,No,Male,No,No,No,Basic service,0,19967.02826958008,19524.463102616424,0.3369858598235268,<=30,Q1 (low)
+20,Zone 1,26,29,Married,3,77,College degree,No,Male,Yes,Yes,Yes,Total service,1,22061.127009175707,0.0,,<=30,Q3
+21,Zone 3,6,30,Unmarried,7,16,Some college,No,Female,No,Yes,No,E-service,1,23334.263253047848,0.0,,<=30,Q1 (low)
+22,Zone 1,68,52,Married,17,120,Did not complete high school,No,Male,No,No,Yes,Basic service,0,27692.229456587498,26956.07338771157,0.051321980761357966,51+,Q4 (high)
+23,Zone 3,53,33,Unmarried,10,101,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,22059.67798640627,24034.9514245788,0.1587282136782603,31-40,Q4 (high)
+24,Zone 3,55,48,Married,19,67,Did not complete high school,No,Male,No,No,No,Basic service,0,27616.949794713513,26836.024484234145,0.055604623029271494,41-50,Q3
+25,Zone 3,14,43,Married,18,36,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28128.1839369873,27748.79652718045,0.022171214990937882,41-50,Q2
+26,Zone 2,1,21,Unmarried,0,33,High school degree,No,Female,No,No,Yes,Plus service,0,23364.50693912383,22999.425095645365,0.19746675538397584,<=30,Q2
+27,Zone 2,42,40,Unmarried,7,37,High school degree,No,Female,Yes,Yes,No,Total service,0,22774.94871698642,23905.38403846499,0.16372513115751697,31-40,Q2
+28,Zone 3,25,33,Married,11,31,Did not complete high school,No,Male,No,No,Yes,Plus service,0,27520.255776185626,26683.75314738043,0.06072951395927628,31-40,Q2
+29,Zone 1,9,21,Married,1,17,High school degree,No,Female,No,No,No,Basic service,0,21539.23944381116,21211.238900469238,0.2678691563981713,<=30,Q1 (low)
+30,Zone 2,13,33,Married,9,19,College degree,No,Female,No,Yes,No,E-service,0,25942.06855865576,25018.46029398294,0.12156215982928753,31-40,Q1 (low)
+31,Zone 1,56,37,Married,6,36,Did not complete high school,No,Female,No,Yes,No,E-service,0,25999.867627226246,25700.79928543129,0.0969264747287869,31-40,Q2
+32,Zone 1,71,53,Married,27,155,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,0,27873.53968118739,27154.50470217842,0.044202749303310696,51+,Q4 (high)
+33,Zone 1,35,50,Married,26,140,High school degree,No,Female,No,No,Yes,Plus service,0,28324.800442557324,28023.22944621163,0.013149643054123472,41-50,Q4 (high)
+34,Zone 1,11,27,Married,8,55,Post-undergraduate degree,No,Male,No,Yes,No,E-service,0,25024.309758498755,24144.339574319216,0.154405793231284,<=30,Q3
+35,Zone 2,60,46,Married,13,163,Some college,No,Male,Yes,Yes,Yes,Total service,0,26438.678124014834,25994.827816301316,0.08616142010464733,41-50,Q4 (high)
+36,Zone 3,20,35,Married,11,52,College degree,No,Male,No,Yes,No,E-service,1,26399.953452743637,0.0,,31-40,Q3
+37,Zone 2,54,60,Unmarried,38,211,College degree,No,Male,Yes,Yes,No,Total service,0,28084.31711968963,27427.82047692279,0.034358976893846926,51+,Q4 (high)
+38,Zone 1,44,57,Married,1,186,High school degree,No,Male,Yes,No,Yes,Plus service,0,27509.151346233844,26686.924485543997,0.06092802682369536,51+,Q4 (high)
+39,Zone 1,11,41,Married,0,39,Did not complete high school,No,Female,Yes,No,Yes,Plus service,1,26189.111208367704,0.0,,41-50,Q2
+40,Zone 2,72,57,Unmarried,34,22,High school degree,Yes,Female,No,No,Yes,Plus service,0,28348.455455558098,28011.02497898894,0.013764640146070595,51+,Q1 (low)
+41,Zone 3,10,41,Unmarried,7,30,Did not complete high school,No,Male,No,No,Yes,Plus service,0,26963.942553381414,26175.249798802663,0.07827655756872465,41-50,Q2
+42,Zone 2,15,28,Unmarried,0,29,High school degree,No,Female,No,No,Yes,Plus service,0,24555.290471007324,23836.863877191314,0.16632337257065322,<=30,Q1 (low)
+43,Zone 2,27,28,Married,4,23,High school degree,No,Male,No,No,No,Basic service,0,23630.169257042624,23701.577076909958,0.17157218573421518,<=30,Q1 (low)
+44,Zone 1,9,36,Married,14,62,College degree,No,Male,Yes,Yes,No,Total service,1,25440.192223252147,0.0,,31-40,Q3
+45,Zone 1,64,43,Married,20,76,College degree,No,Female,No,No,No,Plus service,0,28170.26253624769,27572.898876373274,0.029237512892990036,41-50,Q3
+46,Zone 1,65,41,Married,3,74,College degree,No,Male,Yes,Yes,No,E-service,0,24356.855046899265,25137.004805585868,0.11764606140930178,41-50,Q3
+47,Zone 1,49,51,Married,27,63,College degree,No,Male,No,Yes,No,E-service,0,28149.956621651298,27550.887204714363,0.02994203730802958,51+,Q3
+48,Zone 3,47,41,Married,0,36,College degree,No,Male,No,Yes,No,Total service,1,25606.82144160869,0.0,,41-50,Q2
+49,Zone 3,9,34,Married,9,33,High school degree,No,Female,No,No,No,Basic service,1,25450.816656961924,0.0,,31-40,Q2
+50,Zone 1,5,36,Unmarried,14,29,High school degree,No,Female,No,Yes,Yes,Plus service,1,24777.338471931664,0.0,,31-40,Q1 (low)
+51,Zone 2,30,34,Married,4,27,High school degree,No,Male,No,Yes,No,Basic service,1,20083.612570807072,0.0,,31-40,Q1 (low)
+52,Zone 1,56,52,Married,28,49,High school degree,No,Male,No,No,No,E-service,0,28370.887884898777,28133.634827568887,0.009422093747073146,51+,Q3
+53,Zone 3,10,22,Unmarried,0,24,College degree,No,Male,Yes,Yes,Yes,Total service,0,16539.815156857076,18027.315555945104,0.39453421368383335,<=30,Q1 (low)
+54,Zone 1,7,26,Married,3,26,High school degree,No,Male,No,No,No,Basic service,0,23045.082334165345,22305.808528471465,0.2249520069555503,<=30,Q1 (low)
+55,Zone 1,52,27,Unmarried,6,47,Some college,No,Male,No,No,No,Basic service,0,21466.15351582184,23806.141844973517,0.16732774894336222,<=30,Q2
+56,Zone 2,36,45,Married,1,94,High school degree,No,Female,No,Yes,No,Basic service,1,21794.387703929224,0.0,,41-50,Q4 (high)
+57,Zone 3,27,34,Unmarried,8,21,Some college,No,Female,No,No,No,E-service,0,26939.76152039854,26045.785773910182,0.08406741486420999,31-40,Q1 (low)
+58,Zone 1,58,62,Married,36,27,Did not complete high school,No,Male,No,No,No,Basic service,0,28332.950332005887,27978.86853644343,0.01485174087185992,51+,Q1 (low)
+59,Zone 2,41,52,Unmarried,27,30,High school degree,No,Female,No,No,Yes,Plus service,0,28242.353820259934,27771.153923863178,0.022065047458439402,51+,Q2
+60,Zone 2,47,40,Married,16,127,College degree,No,Female,No,Yes,No,E-service,0,27263.37383641773,26464.98642218227,0.06899920994870057,31-40,Q4 (high)
+61,Zone 2,55,39,Married,15,137,High school degree,No,Female,Yes,No,Yes,Plus service,1,27415.994022732073,0.0,,31-40,Q4 (high)
+62,Zone 2,56,50,Married,1,80,High school degree,No,Female,Yes,No,Yes,Total service,0,27410.34900663045,26644.962464340428,0.06251351570998642,41-50,Q3
+63,Zone 3,35,55,Unmarried,24,30,High school degree,No,Male,No,No,No,Basic service,0,27647.704655157486,26826.941626126976,0.055761160289236056,51+,Q2
+64,Zone 2,69,51,Married,11,438,College degree,No,Female,No,Yes,No,Total service,0,27538.396424583967,26819.122551160388,0.056256463399042445,51+,Q4 (high)
+65,Zone 2,44,39,Unmarried,16,79,High school degree,No,Male,No,Yes,Yes,Total service,1,26125.17752029175,0.0,,31-40,Q3
+66,Zone 3,36,47,Married,16,63,Did not complete high school,No,Male,No,No,No,Basic service,0,27382.53600689124,26528.1120364308,0.06660742780848761,41-50,Q3
+67,Zone 3,28,51,Married,22,40,Some college,No,Female,No,No,Yes,Plus service,0,28297.28390942101,27979.1690194882,0.014595801193346025,51+,Q2
+68,Zone 1,72,67,Married,44,51,Did not complete high school,Yes,Male,No,No,Yes,Plus service,0,28404.50081910316,28350.891023494045,0.0019118171036478504,51+,Q3
+69,Zone 1,16,27,Unmarried,5,37,Some college,No,Male,No,No,No,Basic service,0,21207.589538312186,21629.549065708426,0.2513725865711558,<=30,Q2
+70,Zone 3,3,43,Unmarried,19,61,College degree,No,Female,No,Yes,No,Basic service,1,23165.642168311442,0.0,,41-50,Q3
+71,Zone 1,40,57,Married,15,22,High school degree,No,Male,No,No,No,Basic service,0,27800.09792411063,27019.788115793108,0.04886971267717599,51+,Q1 (low)
+72,Zone 3,16,39,Unmarried,6,44,College degree,No,Female,No,Yes,No,E-service,0,24659.150846550696,23949.33899507991,0.16208000036708625,31-40,Q2
+73,Zone 1,20,42,Unmarried,4,17,Some college,No,Male,No,No,No,Basic service,0,23953.965153228623,23593.73298626227,0.17567266719001196,41-50,Q1 (low)
+74,Zone 2,48,43,Unmarried,13,110,Post-undergraduate degree,No,Female,Yes,Yes,No,E-service,0,24590.560149609657,24861.5643217286,0.12792972899851707,41-50,Q4 (high)
+75,Zone 2,64,48,Married,13,91,High school degree,No,Male,No,No,Yes,Plus service,0,28111.99267623713,27470.639556195783,0.03287851868381264,41-50,Q4 (high)
+76,Zone 1,8,46,Unmarried,3,46,High school degree,No,Male,No,Yes,No,Basic service,0,19767.334297427864,19799.59659726728,0.32376889902250483,41-50,Q2
+77,Zone 1,40,38,Married,10,85,Some college,No,Male,No,No,Yes,Plus service,1,27700.59229088165,0.0,,31-40,Q4 (high)
+78,Zone 2,38,71,Unmarried,27,10,High school degree,Yes,Male,No,No,No,Basic service,0,28196.78114409427,27678.563803164652,0.02530818885163366,51+,Q1 (low)
+79,Zone 1,67,68,Unmarried,28,244,Did not complete high school,No,Female,Yes,No,Yes,Plus service,0,28290.653971198954,27835.75671671067,0.01992861451695349,51+,Q4 (high)
+80,Zone 1,26,42,Unmarried,0,80,College degree,No,Female,Yes,Yes,Yes,Total service,0,21494.09720255094,22547.540418190347,0.21561599505490925,41-50,Q3
+81,Zone 3,41,34,Married,15,83,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,25329.80007815754,25072.18108801731,0.1201331788844181,31-40,Q3
+82,Zone 2,2,31,Unmarried,2,21,Did not complete high school,No,Male,No,No,No,Basic service,1,21321.888683916175,0.0,,31-40,Q1 (low)
+83,Zone 3,20,48,Married,29,24,High school degree,No,Male,Yes,No,Yes,Total service,1,28276.328779868443,0.0,,41-50,Q1 (low)
+84,Zone 2,31,53,Unmarried,2,351,Some college,No,Female,No,No,Yes,Plus service,0,27377.20636355814,26510.355325736982,0.06717473961184084,51+,Q4 (high)
+85,Zone 2,45,52,Married,4,169,College degree,No,Female,No,Yes,No,E-service,0,27134.382726626947,26339.78875749514,0.07354145103915,51+,Q4 (high)
+86,Zone 2,33,27,Married,7,46,High school degree,No,Male,No,No,No,Basic service,0,24061.71218815213,24167.61303177493,0.15394498158942183,<=30,Q2
+87,Zone 1,10,26,Unmarried,6,34,Some college,No,Male,No,No,No,E-service,0,25963.566950381242,25057.6554539317,0.11979596647006363,<=30,Q2
+88,Zone 2,62,54,Married,2,50,College degree,No,Male,Yes,Yes,Yes,Total service,1,25934.40402889025,0.0,,51+,Q3
+89,Zone 2,4,35,Unmarried,16,161,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,1,23791.183214771703,0.0,,31-40,Q4 (high)
+90,Zone 1,42,47,Married,17,212,College degree,No,Male,No,No,Yes,Plus service,0,28178.736268609384,27625.61401178263,0.02722819552281308,41-50,Q4 (high)
+91,Zone 3,27,51,Married,3,80,Post-undergraduate degree,No,Male,No,Yes,No,E-service,0,26978.467711606525,26083.861599117656,0.08267050349599092,51+,Q3
+92,Zone 2,38,42,Unmarried,1,30,College degree,No,Female,No,No,No,Basic service,0,23332.715638858088,23993.772837525605,0.16044400933242076,41-50,Q2
+93,Zone 3,52,61,Married,3,53,Post-undergraduate degree,No,Female,Yes,Yes,No,E-service,0,26772.84643241353,26120.86105816497,0.08155136035072952,51+,Q3
+94,Zone 3,35,33,Unmarried,9,73,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,21812.55465164458,23205.612145063555,0.19029083306286132,31-40,Q3
+95,Zone 3,3,20,Married,1,17,High school degree,No,Female,No,No,No,Basic service,1,21318.32180642109,0.0,,<=30,Q1 (low)
+96,Zone 2,17,33,Unmarried,9,23,Post-undergraduate degree,No,Male,Yes,Yes,No,Total service,1,21812.55465164458,0.0,,31-40,Q1 (low)
+97,Zone 1,55,53,Married,21,34,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28304.232095865933,27894.619080511235,0.01780403103266337,51+,Q2
+98,Zone 3,43,36,Married,5,107,Did not complete high school,No,Female,No,No,No,E-service,1,27596.883156256503,0.0,,31-40,Q4 (high)
+99,Zone 2,47,25,Married,5,21,Did not complete high school,No,Female,No,No,Yes,Plus service,1,26431.721516627338,0.0,,<=30,Q1 (low)
+100,Zone 3,65,58,Unmarried,30,83,High school degree,No,Female,No,No,No,E-service,0,28356.93102951752,28055.207197659875,0.012194737659473986,51+,Q3
+101,Zone 1,13,20,Unmarried,1,17,Some college,No,Male,No,Yes,Yes,Total service,0,19569.12281510078,20332.846200733515,0.3023613645960418,<=30,Q1 (low)
+102,Zone 3,64,25,Married,4,76,Some college,No,Female,No,No,Yes,Plus service,0,26316.811628768883,25972.871702606164,0.08696182518696938,<=30,Q3
+103,Zone 2,12,24,Unmarried,2,19,Did not complete high school,No,Male,No,No,Yes,Plus service,1,24288.94606014302,0.0,,<=30,Q1 (low)
+104,Zone 1,29,32,Married,0,49,College degree,No,Female,No,Yes,No,E-service,1,24372.52652334926,0.0,,31-40,Q3
+105,Zone 2,23,47,Unmarried,21,173,Some college,No,Female,No,No,No,E-service,0,28144.49433880233,27664.31017262538,0.025527877210517524,41-50,Q4 (high)
+106,Zone 2,14,35,Unmarried,4,47,Some college,No,Female,No,No,Yes,E-service,1,26637.013919315454,0.0,,31-40,Q2
+107,Zone 1,35,61,Unmarried,23,41,High school degree,No,Male,No,No,No,Basic service,0,27842.32111936501,27082.724331744717,0.046538958853555856,51+,Q2
+108,Zone 3,26,39,Unmarried,8,105,Some college,No,Female,Yes,No,Yes,Total service,0,26224.32953938705,25398.07929097697,0.10794284902256046,31-40,Q4 (high)
+109,Zone 1,13,54,Unmarried,2,31,College degree,No,Male,Yes,Yes,No,Basic service,0,18327.35212254447,19604.21822194814,0.33122960803729296,51+,Q2
+110,Zone 2,69,40,Married,13,41,High school degree,No,Male,No,No,No,E-service,0,28057.60028857345,27387.69423153598,0.03585438493989157,31-40,Q2
+111,Zone 3,61,50,Married,30,102,College degree,No,Female,No,Yes,No,E-service,0,28191.669152709972,27616.295299629775,0.02768282719130566,41-50,Q4 (high)
+112,Zone 2,45,22,Married,2,36,College degree,No,Female,No,No,No,E-service,1,26336.455354442653,0.0,,<=30,Q2
+113,Zone 2,3,37,Unmarried,13,24,Did not complete high school,No,Female,Yes,No,No,Basic service,0,22633.547107172082,21927.0838713405,0.23966019407283345,31-40,Q1 (low)
+114,Zone 2,53,22,Unmarried,1,25,College degree,No,Male,No,Yes,No,E-service,0,20136.373883507367,23434.97456938691,0.1812910134402378,<=30,Q1 (low)
+115,Zone 1,59,42,Unmarried,1,68,High school degree,No,Female,No,No,Yes,Plus service,0,26451.166735042338,25990.743454666335,0.0863105547602403,41-50,Q3
+116,Zone 1,13,34,Unmarried,11,20,Some college,No,Female,No,Yes,No,Basic service,0,19101.50694006963,20054.59252910871,0.31336540579999383,31-40,Q1 (low)
+117,Zone 3,31,31,Unmarried,4,48,Did not complete high school,No,Male,No,No,Yes,Plus service,0,25625.423359806944,25038.6725983458,0.12135587910709089,31-40,Q3
+118,Zone 1,40,29,Married,6,40,High school degree,No,Female,No,No,Yes,Plus service,0,26885.09985778105,26092.208402548225,0.08254438415683674,<=30,Q2
+119,Zone 1,48,55,Unmarried,15,79,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28049.45504746746,27375.622347125052,0.036182978034902336,51+,Q3
+120,Zone 3,3,31,Unmarried,1,28,Did not complete high school,No,Male,No,Yes,Yes,Basic service,1,15260.371374111635,0.0,,31-40,Q1 (low)
+121,Zone 2,51,48,Unmarried,12,64,High school degree,No,Female,No,No,No,Basic service,0,26088.16732686276,25677.945314290384,0.09776766811966986,41-50,Q3
+122,Zone 3,33,41,Unmarried,15,37,High school degree,No,Male,No,No,No,Basic service,0,25681.786627541263,25117.6329564033,0.11843161978059302,41-50,Q2
+123,Zone 3,14,47,Married,7,48,Did not complete high school,No,Male,No,No,No,Basic service,0,26617.309274815376,25706.211401267952,0.09601041617005046,41-50,Q3
+124,Zone 1,17,42,Married,6,131,Post-undergraduate degree,No,Male,No,Yes,No,E-service,1,26513.529251566317,0.0,,41-50,Q4 (high)
+125,Zone 3,19,29,Married,9,18,High school degree,No,Male,No,Yes,Yes,Basic service,1,20277.762548358958,0.0,,<=30,Q1 (low)
+126,Zone 2,58,36,Unmarried,10,38,High school degree,No,Female,No,No,No,E-service,0,27244.3217962804,26517.44823847564,0.0671390688652238,31-40,Q2
+127,Zone 3,22,23,Unmarried,3,37,High school degree,No,Female,Yes,Yes,No,Total service,0,17725.73273739001,20467.53600987252,0.2965811269830506,<=30,Q2
+128,Zone 2,29,31,Married,1,60,College degree,No,Male,No,Yes,No,E-service,1,24398.593263668994,0.0,,31-40,Q3
+129,Zone 3,14,22,Married,2,13,Some college,No,Female,No,Yes,No,E-service,1,23019.865929427797,0.0,,<=30,Q1 (low)
+130,Zone 2,70,64,Married,18,98,Did not complete high school,No,Female,Yes,No,Yes,Total service,0,28305.07731908366,27872.011637435877,0.01865715892680042,51+,Q4 (high)
+131,Zone 1,62,52,Married,2,195,Did not complete high school,No,Male,No,No,Yes,Plus service,1,27878.906645154195,0.0,,51+,Q4 (high)
+132,Zone 2,7,35,Married,0,47,Did not complete high school,No,Male,No,No,No,Basic service,1,24038.125022001208,0.0,,31-40,Q2
+133,Zone 1,56,47,Married,19,65,High school degree,No,Male,Yes,No,Yes,Total service,0,28081.606062435963,27422.290915236983,0.03456725476434386,41-50,Q3
+134,Zone 1,50,50,Married,22,150,Post-undergraduate degree,No,Female,Yes,Yes,Yes,E-service,1,27515.18149351953,0.0,,41-50,Q4 (high)
+135,Zone 2,57,39,Unmarried,6,106,Post-undergraduate degree,No,Male,No,No,Yes,Plus service,0,26707.52687225007,26126.674996795617,0.08134772855846062,31-40,Q4 (high)
+136,Zone 3,2,40,Unmarried,19,51,College degree,No,Female,Yes,Yes,No,Basic service,0,19772.06700048234,19205.562118847316,0.3487769459637302,31-40,Q3
+137,Zone 2,40,38,Unmarried,17,96,College degree,No,Female,No,No,No,Basic service,0,25598.244031098573,25205.74826165346,0.1151817691020276,31-40,Q4 (high)
+138,Zone 2,6,43,Unmarried,4,33,Post-undergraduate degree,No,Male,No,No,Yes,Plus service,0,26847.309417210916,26201.48020073168,0.07656106280409469,41-50,Q2
+139,Zone 3,23,25,Married,6,38,High school degree,No,Female,No,No,Yes,Plus service,0,26541.805583106005,25643.26784760717,0.09879186652043948,<=30,Q2
+140,Zone 3,11,32,Unmarried,6,125,College degree,No,Male,Yes,Yes,Yes,Total service,1,20813.736448882024,0.0,,31-40,Q4 (high)
+141,Zone 1,29,37,Married,13,145,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,25418.939410597824,24854.939603955983,0.12819002958926606,31-40,Q4 (high)
+142,Zone 1,42,44,Married,2,99,High school degree,No,Male,No,No,No,Plus service,0,27547.419779829826,26721.427058467838,0.059661580178463014,41-50,Q4 (high)
+143,Zone 1,20,34,Married,2,22,College degree,No,Female,No,Yes,Yes,Total service,0,24978.73105432759,24310.78197051866,0.148498586261803,31-40,Q1 (low)
+144,Zone 2,72,60,Married,21,31,Did not complete high school,Yes,Male,No,No,No,E-service,0,28370.446956942826,28104.161346215093,0.01049586552377546,51+,Q2
+145,Zone 1,2,36,Unmarried,3,25,Did not complete high school,No,Female,No,No,Yes,Plus service,0,26073.875354581174,25684.611405007625,0.09423936866983273,31-40,Q1 (low)
+146,Zone 3,46,25,Unmarried,5,57,Post-undergraduate degree,No,Female,No,Yes,Yes,Basic service,0,14896.8215562735,21563.17240947251,0.25289342099793466,<=30,Q3
+147,Zone 2,39,51,Married,21,41,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,0,27488.803826450367,26649.886184447223,0.06222293036928028,51+,Q2
+148,Zone 3,24,25,Married,1,20,Some college,No,Female,No,Yes,Yes,E-service,1,23365.637679736898,0.0,,<=30,Q1 (low)
+149,Zone 3,59,43,Married,4,101,High school degree,No,Female,No,No,No,E-service,0,27839.07304565329,27089.450931344185,0.0464984839354049,41-50,Q4 (high)
+150,Zone 1,65,37,Unmarried,8,56,High school degree,No,Male,No,No,No,E-service,0,27156.881150965815,26497.95926039667,0.0678593541605228,31-40,Q3
+151,Zone 2,50,27,Married,5,22,High school degree,No,Female,No,No,No,Basic service,0,23659.190043066472,24519.427729884606,0.14064848420210108,<=30,Q1 (low)
+152,Zone 1,57,37,Unmarried,11,108,College degree,No,Female,No,Yes,No,Plus service,0,24392.301253642636,24984.39040201041,0.1233284519855764,31-40,Q4 (high)
+153,Zone 3,61,48,Unmarried,14,115,College degree,No,Female,Yes,Yes,Yes,Total service,0,25421.035082868602,25494.10501811936,0.10450820966093921,41-50,Q4 (high)
+154,Zone 3,34,54,Unmarried,31,53,College degree,No,Male,Yes,Yes,Yes,Total service,0,27612.79084097393,26784.32270201403,0.05728696003066425,51+,Q3
+155,Zone 3,38,53,Unmarried,13,242,College degree,No,Male,Yes,No,Yes,Total service,0,27653.906818783405,26835.746771899965,0.05548392173503769,51+,Q4 (high)
+156,Zone 1,3,24,Married,2,20,High school degree,No,Female,Yes,Yes,No,Plus service,0,19456.812843862936,18935.185134327363,0.35912276508103314,<=30,Q1 (low)
+157,Zone 2,4,47,Unmarried,5,123,College degree,No,Male,No,Yes,Yes,Basic service,0,20560.68342528788,19986.674000592746,0.3166688593160156,41-50,Q4 (high)
+158,Zone 2,15,35,Unmarried,0,34,Did not complete high school,No,Male,No,No,No,Basic service,0,21689.687855432712,21838.295449108435,0.24326560102748784,31-40,Q2
+159,Zone 1,25,29,Married,8,31,College degree,No,Female,No,Yes,No,E-service,1,25301.298997735044,0.0,,<=30,Q2
+160,Zone 3,21,44,Unmarried,25,47,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28064.293478539203,27530.76659588293,0.030182316463907788,41-50,Q2
+161,Zone 3,50,37,Married,11,48,Some college,No,Female,No,No,Yes,Plus service,0,27707.51843937468,26918.45839646255,0.052605131779391856,31-40,Q3
+162,Zone 2,65,64,Married,22,13,High school degree,Yes,Female,No,No,Yes,Plus service,0,28369.295895238793,28109.416794160123,0.010295359545147487,51+,Q1 (low)
+163,Zone 2,59,52,Married,18,78,Did not complete high school,No,Male,No,No,No,Basic service,0,27740.939531251734,26978.306260762733,0.050494212855887066,51+,Q3
+164,Zone 3,29,26,Unmarried,7,34,Did not complete high school,No,Female,No,No,No,Plus service,0,25432.896761328786,24864.363532017564,0.1278382792801115,<=30,Q2
+165,Zone 1,60,46,Unmarried,17,81,Post-undergraduate degree,No,Female,No,Yes,No,E-service,0,26911.923133968507,26289.251277551477,0.07543019409107188,41-50,Q3
+166,Zone 1,71,45,Married,14,86,High school degree,No,Male,No,Yes,No,E-service,0,27422.72164496915,26733.390908136265,0.059352496618154005,41-50,Q4 (high)
+167,Zone 3,38,27,Married,0,26,College degree,No,Male,Yes,Yes,Yes,Total service,1,20852.746816797582,0.0,,<=30,Q1 (low)
+168,Zone 3,16,34,Married,5,51,High school degree,No,Female,No,No,No,Basic service,0,24802.846223250886,24062.119088224754,0.15779934887397673,31-40,Q3
+169,Zone 3,7,31,Unmarried,10,59,Some college,No,Male,Yes,No,No,Basic service,0,20572.98728545199,20277.546649411917,0.30482249583313836,31-40,Q3
+170,Zone 1,59,53,Unmarried,21,112,College degree,No,Male,No,Yes,No,E-service,1,27626.74159563821,0.0,,51+,Q4 (high)
+171,Zone 2,22,56,Married,14,57,College degree,No,Male,Yes,Yes,Yes,Total service,0,27309.83498605566,26439.377371802628,0.06951447155130897,51+,Q3
+172,Zone 1,18,48,Married,20,41,Did not complete high school,No,Female,No,No,No,Basic service,0,27669.89055755806,26938.57865150579,0.051217329650089516,41-50,Q2
+173,Zone 2,64,46,Married,19,168,High school degree,No,Female,Yes,Yes,Yes,Total service,0,27028.900365783746,26401.082576387245,0.07137178371902608,41-50,Q4 (high)
+174,Zone 2,7,33,Unmarried,4,29,College degree,No,Female,No,Yes,No,Basic service,1,16732.421260970856,0.0,,31-40,Q1 (low)
+175,Zone 3,65,58,Unmarried,13,167,High school degree,No,Female,No,No,No,E-service,0,28174.177215531567,27579.717582234032,0.028998738683907233,51+,Q4 (high)
+176,Zone 3,7,24,Unmarried,5,29,High school degree,No,Male,No,Yes,No,Basic service,1,14627.261431052619,0.0,,<=30,Q1 (low)
+177,Zone 1,64,55,Unmarried,28,104,Did not complete high school,No,Female,No,No,No,Plus service,0,28286.874597183545,27829.712534782408,0.020132034181659764,51+,Q4 (high)
+178,Zone 3,42,22,Married,0,46,College degree,No,Male,Yes,Yes,Yes,Total service,1,19666.586285987145,0.0,,<=30,Q2
+179,Zone 3,33,26,Unmarried,5,46,College degree,No,Female,No,Yes,Yes,Total service,0,22011.591956471002,23189.558517318117,0.19093685333914656,<=30,Q2
+180,Zone 1,3,33,Unmarried,8,51,College degree,No,Female,No,No,No,Basic service,1,23171.917323579735,0.0,,31-40,Q3
+181,Zone 2,69,42,Married,11,65,High school degree,No,Male,Yes,Yes,Yes,Total service,0,25754.55168041911,25761.42214901184,0.09468441824491136,41-50,Q3
+182,Zone 2,9,33,Unmarried,1,48,High school degree,No,Male,No,No,No,Basic service,0,21507.02214463411,21187.078589887693,0.268819375673055,31-40,Q3
+183,Zone 3,22,34,Married,1,46,Some college,No,Male,No,Yes,No,E-service,0,24859.09393911418,24283.062837568134,0.14957700665200901,31-40,Q2
+184,Zone 2,53,63,Married,15,43,High school degree,No,Male,No,Yes,No,E-service,0,28112.443658538265,27476.617368183935,0.03261293134923604,51+,Q2
+185,Zone 3,71,53,Unmarried,30,110,Did not complete high school,No,Male,No,No,No,E-service,0,28331.323807877612,27951.58941833806,0.015853654167446107,51+,Q4 (high)
+186,Zone 3,24,26,Unmarried,2,32,Some college,No,Male,No,No,No,Basic service,0,20167.795670243482,21772.53844292977,0.24557148314130184,<=30,Q2
+187,Zone 3,12,22,Married,1,18,Some college,No,Female,No,Yes,No,Basic service,0,16106.713843776288,18177.109840322715,0.3883330865528324,<=30,Q1 (low)
+188,Zone 1,25,39,Married,1,26,College degree,No,Male,Yes,Yes,No,E-service,1,23622.416899758307,0.0,,31-40,Q1 (low)
+189,Zone 3,63,28,Married,9,34,High school degree,No,Female,Yes,No,Yes,Plus service,0,25909.70469815111,25752.477425867146,0.095023082517941,<=30,Q2
+190,Zone 1,33,54,Married,18,57,College degree,No,Female,No,Yes,Yes,Plus service,1,27800.052130753164,0.0,,51+,Q3
+191,Zone 2,57,54,Married,20,21,High school degree,No,Female,No,No,No,Basic service,0,27898.567669528547,27159.46516292378,0.04397648247688424,51+,Q1 (low)
+192,Zone 3,13,33,Unmarried,7,38,Some college,No,Female,Yes,Yes,Yes,Total service,0,21303.68693559518,21415.598693153912,0.25979412932302515,31-40,Q2
+193,Zone 1,13,21,Unmarried,2,19,Some college,No,Female,No,Yes,No,E-service,1,20175.2546508979,0.0,,<=30,Q1 (low)
+194,Zone 1,71,39,Unmarried,2,40,Some college,No,Male,Yes,No,No,Plus service,0,24669.23180459264,25359.836917373173,0.10941021197530698,31-40,Q2
+195,Zone 3,18,69,Married,11,58,Some college,No,Male,Yes,Yes,Yes,Total service,0,27779.202776008395,27098.27747214698,0.04547195216650324,51+,Q3
+196,Zone 1,17,51,Married,10,95,High school degree,No,Female,No,No,No,Basic service,1,27198.184259142912,0.0,,51+,Q4 (high)
+197,Zone 2,22,43,Unmarried,4,114,High school degree,No,Male,No,No,No,Basic service,0,24122.790176767463,23787.45382755635,0.16832225605679685,41-50,Q4 (high)
+198,Zone 2,65,65,Married,27,128,Some college,No,Male,No,No,Yes,Plus service,0,28386.392791576072,28200.643908160757,0.007109783208732345,51+,Q4 (high)
+199,Zone 3,7,40,Unmarried,9,33,College degree,No,Female,No,Yes,No,Basic service,0,20003.75485571317,19841.879910972417,0.32214907792447245,31-40,Q2
+200,Zone 3,72,66,Unmarried,30,460,College degree,No,Female,Yes,Yes,Yes,Total service,0,28004.19121859493,27316.175231561883,0.038417708924608496,51+,Q4 (high)
+201,Zone 1,35,43,Unmarried,12,224,Some college,No,Male,No,No,No,Basic service,0,25494.954699150636,25039.352641829322,0.12134830860352752,41-50,Q4 (high)
+202,Zone 1,24,39,Unmarried,2,122,College degree,No,Male,No,Yes,Yes,Total service,0,23844.51819234475,23696.99079534917,0.17175745297788592,31-40,Q4 (high)
+203,Zone 1,64,24,Married,0,23,Some college,No,Female,No,Yes,No,E-service,0,22957.151990488877,24642.169984978624,0.1359712191581114,<=30,Q1 (low)
+204,Zone 2,63,63,Married,19,191,Some college,No,Male,No,No,No,E-service,0,28372.527280877996,28128.288896929884,0.009629969252656578,51+,Q4 (high)
+205,Zone 1,38,31,Married,7,187,College degree,No,Male,Yes,No,Yes,Total service,1,26519.162549145265,0.0,,31-40,Q4 (high)
+206,Zone 2,29,37,Married,9,119,Some college,No,Male,No,No,No,Basic service,0,25822.46371619991,25136.760908788903,0.11769017796328174,31-40,Q4 (high)
+207,Zone 1,72,69,Married,49,44,High school degree,Yes,Female,No,No,No,Plus service,0,28405.866484798746,28375.18361993506,0.0010775288842623798,51+,Q2
+208,Zone 1,10,27,Married,2,15,Some college,No,Female,Yes,Yes,Yes,Total service,1,21377.623318475235,0.0,,<=30,Q1 (low)
+209,Zone 3,72,64,Unmarried,41,674,College degree,No,Female,Yes,No,Yes,Plus service,0,28359.743179653007,28056.13216225418,0.01218010365998301,51+,Q4 (high)
+210,Zone 3,52,23,Married,4,33,College degree,No,Female,No,No,Yes,Plus service,0,26107.6022167031,25703.43479233555,0.09683168355484617,<=30,Q2
+211,Zone 3,13,55,Unmarried,3,250,High school degree,No,Female,No,No,No,Basic service,0,25687.398281555652,24773.9953665907,0.13074404803316264,51+,Q4 (high)
+212,Zone 1,3,33,Unmarried,6,64,College degree,No,Male,No,No,No,Basic service,1,22722.258024813917,0.0,,31-40,Q3
+213,Zone 3,39,24,Married,2,26,High school degree,No,Male,No,No,No,Basic service,1,22420.02198591518,0.0,,<=30,Q1 (low)
+214,Zone 2,28,29,Unmarried,4,23,Some college,No,Male,No,Yes,Yes,E-service,0,22462.760456982538,23138.054170442956,0.19298146530673876,<=30,Q1 (low)
+215,Zone 2,46,42,Unmarried,9,52,College degree,No,Male,No,No,No,E-service,0,27522.750022613964,26707.941416196903,0.060182311189111326,41-50,Q3
+216,Zone 2,62,46,Unmarried,27,200,Some college,No,Female,No,No,No,Basic service,0,27361.79300203315,26636.049629010253,0.06285352565965485,41-50,Q4 (high)
+217,Zone 2,23,33,Married,7,28,Did not complete high school,No,Male,No,No,Yes,Plus service,0,27253.08872292727,26370.640709102132,0.07205971930050548,31-40,Q1 (low)
+218,Zone 3,23,25,Married,5,19,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,21703.789856936743,0.0,,<=30,Q1 (low)
+219,Zone 2,72,61,Married,39,76,Some college,No,Male,Yes,Yes,Yes,Total service,0,28293.26964939156,27836.997517864205,0.0198995370548245,51+,Q3
+220,Zone 3,56,60,Unmarried,26,70,High school degree,No,Male,No,No,No,Basic service,0,27924.904764143936,27192.61254756743,0.04278286050344049,51+,Q3
+221,Zone 1,8,30,Unmarried,1,34,High school degree,No,Female,No,No,Yes,Plus service,0,25026.702053345187,24139.921772587393,0.15426550148899376,<=30,Q2
+222,Zone 3,3,36,Unmarried,7,34,Post-undergraduate degree,No,Female,Yes,No,Yes,Total service,0,25757.718267001153,25194.195111129113,0.11310350665639612,31-40,Q2
+223,Zone 3,37,37,Unmarried,7,172,Some college,No,Male,No,No,No,Basic service,0,23690.940407294227,24123.173515638624,0.15558745501506777,31-40,Q4 (high)
+224,Zone 3,37,53,Married,13,48,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28199.823277958545,27689.451587401356,0.024910699142943304,51+,Q3
+225,Zone 2,6,30,Unmarried,9,45,High school degree,No,Female,No,No,No,Basic service,1,22818.495890805767,0.0,,<=30,Q2
+226,Zone 1,48,47,Unmarried,9,72,Some college,No,Male,Yes,No,Yes,Total service,1,27032.50783314016,0.0,,41-50,Q3
+227,Zone 2,43,43,Married,3,55,College degree,No,Female,Yes,Yes,Yes,Total service,0,24617.90565154398,24749.479532061374,0.132121603308472,41-50,Q3
+228,Zone 2,21,29,Unmarried,7,40,College degree,No,Female,No,Yes,Yes,Basic service,0,16596.181606357917,19844.413247714845,0.32119348622407473,<=30,Q2
+229,Zone 3,6,33,Unmarried,12,26,Some college,No,Male,Yes,Yes,Yes,Plus service,1,21444.369029088564,0.0,,31-40,Q1 (low)
+230,Zone 2,69,51,Unmarried,18,96,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28036.976201954687,27357.95236337294,0.03691649615744996,51+,Q4 (high)
+231,Zone 1,22,33,Unmarried,9,54,Did not complete high school,No,Male,No,No,Yes,Plus service,0,26480.074301578974,25578.47812107816,0.1011585718348722,31-40,Q3
+232,Zone 1,28,40,Married,1,47,High school degree,No,Female,No,No,Yes,Plus service,0,27254.54692756256,26371.895879094714,0.07215684512329823,31-40,Q2
+233,Zone 1,71,47,Married,23,142,Did not complete high school,No,Male,No,No,No,E-service,0,28318.188435722317,27909.60918069993,0.017333259947876933,41-50,Q4 (high)
+234,Zone 2,7,37,Unmarried,5,57,College degree,No,Male,No,No,No,Basic service,0,23267.900231014813,22501.892304915356,0.2173092153637849,31-40,Q3
+235,Zone 1,63,29,Unmarried,10,20,Some college,No,Male,Yes,Yes,Yes,Total service,0,21189.244803830603,24091.786480940784,0.15648733410470506,<=30,Q1 (low)
+236,Zone 2,53,57,Unmarried,25,37,Did not complete high school,No,Male,No,No,Yes,E-service,0,28319.445608191414,27945.621964568854,0.015998572753226803,51+,Q2
+237,Zone 2,50,52,Married,17,36,College degree,No,Male,Yes,No,Yes,Total service,0,28136.43778098871,27523.728376249794,0.030915549135533738,51+,Q2
+238,Zone 2,39,31,Married,6,24,College degree,No,Male,No,No,Yes,Total service,0,27375.935374635545,26531.8891744029,0.06650531486292444,31-40,Q1 (low)
+239,Zone 3,16,19,Unmarried,0,21,High school degree,No,Female,No,No,No,Basic service,0,17831.959756288503,19766.416233200907,0.3245998351855648,<=30,Q1 (low)
+240,Zone 3,43,51,Married,15,186,Some college,No,Male,Yes,No,Yes,Total service,0,28066.884857389014,27412.64270203694,0.03481812766440673,51+,Q4 (high)
+241,Zone 3,44,31,Unmarried,12,30,Did not complete high school,No,Female,No,No,No,Basic service,0,23657.964672610917,24340.944235148923,0.1473631594498267,31-40,Q2
+242,Zone 2,72,66,Married,43,96,High school degree,No,Female,Yes,No,Yes,Total service,0,28400.496478974015,28301.189339201293,0.00362813847892951,51+,Q4 (high)
+243,Zone 3,61,76,Unmarried,39,15,Did not complete high school,Yes,Male,No,No,Yes,Plus service,0,28400.873095519055,28316.062999995964,0.00310051248719434,51+,Q1 (low)
+244,Zone 3,43,21,Married,1,25,Did not complete high school,No,Male,No,Yes,Yes,E-service,1,22595.54173779377,0.0,,<=30,Q1 (low)
+245,Zone 3,24,39,Unmarried,11,49,Some college,No,Female,No,Yes,No,Basic service,0,20320.14969673475,21843.95145535207,0.2428051488991042,31-40,Q3
+246,Zone 3,64,45,Unmarried,4,38,High school degree,No,Female,Yes,No,Yes,Plus service,1,25797.32047841393,0.0,,41-50,Q2
+247,Zone 2,64,38,Unmarried,0,29,High school degree,No,Male,No,No,No,E-service,0,26485.327663486267,26065.33690017388,0.083587564640203,31-40,Q1 (low)
+248,Zone 1,24,26,Unmarried,7,55,High school degree,No,Female,No,No,No,Basic service,0,21501.988250699756,22417.34012656228,0.22066790291203642,<=30,Q3
+249,Zone 3,33,55,Married,21,64,Some college,No,Female,No,No,Yes,Basic service,0,27964.76070602546,27272.670145589145,0.03969087355110279,51+,Q3
+250,Zone 2,33,33,Married,12,42,College degree,No,Female,Yes,No,No,E-service,0,27171.21127259024,26301.67691047842,0.07481311997917095,31-40,Q2
+251,Zone 1,2,40,Unmarried,9,134,College degree,No,Male,No,Yes,No,Basic service,0,20003.75485571317,19427.88838378404,0.3398109890616461,31-40,Q4 (high)
+252,Zone 2,42,48,Married,22,82,Did not complete high school,No,Female,No,Yes,Yes,Total service,0,27930.631583179613,27199.2134562845,0.04244418746371048,41-50,Q3
+253,Zone 1,52,54,Married,5,153,Post-undergraduate degree,No,Male,Yes,Yes,No,E-service,1,26344.24580071897,0.0,,51+,Q4 (high)
+254,Zone 1,45,66,Unmarried,43,144,High school degree,No,Female,No,Yes,No,E-service,0,28358.151156218395,28105.210972717032,0.01036590257644543,51+,Q4 (high)
+255,Zone 3,3,25,Unmarried,4,22,College degree,No,Male,Yes,Yes,Yes,Total service,1,18542.546922649843,0.0,,<=30,Q1 (low)
+256,Zone 2,37,53,Married,16,35,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28246.65607608455,27797.93216655378,0.021077836360977487,51+,Q2
+257,Zone 2,28,57,Unmarried,33,82,College degree,No,Female,Yes,Yes,Yes,E-service,1,27844.924901939237,0.0,,51+,Q3
+258,Zone 3,40,63,Married,9,61,Did not complete high school,No,Male,No,No,No,Basic service,0,27762.380040374406,26970.91613607208,0.05062995914519586,51+,Q3
+259,Zone 2,37,33,Unmarried,1,102,High school degree,No,Male,No,Yes,No,Total service,0,22497.282317040284,23587.87387753664,0.175767104530554,31-40,Q4 (high)
+260,Zone 3,7,27,Unmarried,5,31,Some college,No,Male,Yes,Yes,Yes,Total service,1,19338.51538437911,0.0,,<=30,Q2
+261,Zone 1,71,56,Unmarried,23,170,Did not complete high school,No,Female,Yes,No,Yes,Total service,0,28113.526614702103,27474.368330661688,0.03276866942356149,51+,Q4 (high)
+262,Zone 2,19,46,Unmarried,11,26,High school degree,No,Female,No,Yes,No,Basic service,0,21897.499251852696,22274.568445885943,0.22627888021917864,41-50,Q1 (low)
+263,Zone 2,61,40,Unmarried,15,85,Some college,No,Female,No,No,Yes,Plus service,0,27494.449177262177,26744.09448156969,0.05894523064064339,31-40,Q4 (high)
+264,Zone 3,70,53,Married,16,183,High school degree,No,Female,No,No,No,E-service,0,28301.844503303066,27862.832116277903,0.01898127958916518,51+,Q4 (high)
+265,Zone 2,60,55,Married,13,67,Did not complete high school,No,Female,No,No,No,Basic service,0,27618.02223060469,26855.15181674194,0.05493414930465368,51+,Q3
+266,Zone 3,48,45,Married,5,42,Did not complete high school,No,Female,No,No,No,Basic service,0,26196.017055025965,25699.02815445916,0.09699156991865754,41-50,Q2
+267,Zone 1,8,63,Married,1,31,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28132.645949988804,27882.55192071925,0.017050695281438433,51+,Q2
+268,Zone 2,58,58,Married,10,96,High school degree,No,Male,No,No,No,Plus service,0,28221.41251263394,27681.6258093809,0.025350163873543274,51+,Q4 (high)
+269,Zone 1,16,24,Married,5,24,Some college,No,Male,No,No,Yes,Plus service,0,26333.19826860346,25406.534327794972,0.10727574086589142,<=30,Q1 (low)
+270,Zone 2,33,33,Unmarried,4,53,High school degree,No,Female,No,No,No,Basic service,0,22251.397626581576,23295.5246465089,0.1869088036421387,31-40,Q3
+271,Zone 2,39,25,Unmarried,4,18,Did not complete high school,No,Female,No,No,No,Plus service,0,24806.586848702023,24740.985095231666,0.1324532008169198,<=30,Q1 (low)
+272,Zone 1,62,51,Unmarried,10,43,College degree,No,Male,No,Yes,No,E-service,0,26650.54777334016,26140.963480152604,0.08083051029626875,51+,Q2
+273,Zone 1,50,34,Unmarried,10,104,Some college,No,Male,Yes,Yes,Yes,Total service,0,22268.1726801062,24003.746546430062,0.15993358958890613,31-40,Q4 (high)
+274,Zone 2,48,55,Unmarried,31,26,Did not complete high school,No,Male,No,No,No,Basic service,0,27949.60340797884,27223.23157344925,0.041635906489977725,51+,Q1 (low)
+275,Zone 3,31,62,Unmarried,5,56,High school degree,No,Female,Yes,No,Yes,Plus service,0,27371.522508216465,26504.097537149406,0.06740240649115214,51+,Q3
+276,Zone 2,65,33,Married,9,49,High school degree,No,Male,No,No,Yes,E-service,0,27672.73955115903,26926.68485814371,0.05237201650107037,31-40,Q3
+277,Zone 1,36,58,Unmarried,34,80,Did not complete high school,No,Female,No,No,No,E-service,0,28373.405533741003,28197.835327057073,0.007096795876820883,51+,Q3
+278,Zone 1,61,46,Unmarried,5,318,Some college,No,Female,Yes,No,Yes,Plus service,0,26045.232072926647,25793.36755629643,0.09352835179070007,41-50,Q4 (high)
+279,Zone 2,48,42,Unmarried,21,35,College degree,No,Male,No,No,Yes,Plus service,0,27877.138825184156,27123.183150992376,0.045225334211887125,41-50,Q2
+280,Zone 3,35,45,Unmarried,17,29,Did not complete high school,No,Male,No,No,Yes,Basic service,0,26380.20330999834,25642.58229761883,0.09901725105512593,41-50,Q1 (low)
+281,Zone 1,51,28,Unmarried,8,43,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,0,20424.023386739253,23439.61554791667,0.18114832150838978,<=30,Q2
+282,Zone 2,49,51,Married,5,80,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,25989.761116286576,0.0,,51+,Q3
+283,Zone 1,35,39,Married,11,30,Some college,No,Female,No,No,Yes,Plus service,1,27788.084514672806,0.0,,31-40,Q2
+284,Zone 1,58,70,Unmarried,2,9,Some college,Yes,Female,No,Yes,No,E-service,0,27359.44145570453,26611.73726852452,0.06372281750934128,51+,Q1 (low)
+285,Zone 1,23,35,Married,0,23,High school degree,No,Male,No,No,Yes,Plus service,0,26806.15701323753,25896.3434019067,0.0894530829611081,31-40,Q1 (low)
+286,Zone 2,26,39,Married,15,58,College degree,No,Female,No,Yes,Yes,Plus service,0,26689.152308352,25802.032548046343,0.09300899368164417,31-40,Q3
+287,Zone 1,38,37,Married,1,52,Did not complete high school,No,Female,Yes,No,Yes,Total service,0,26426.145014707334,25716.03660117786,0.09633317274637687,31-40,Q3
+288,Zone 1,35,66,Married,44,14,Some college,Yes,Female,No,No,Yes,Plus service,0,28404.2344335297,28375.643070484155,0.0010291040908319005,51+,Q1 (low)
+289,Zone 2,37,50,Unmarried,9,110,High school degree,No,Female,No,No,Yes,Plus service,0,27642.799986034344,26821.664553358674,0.055980085911772504,41-50,Q4 (high)
+290,Zone 2,48,43,Married,1,60,High school degree,No,Male,No,No,No,E-service,0,27702.95458484911,26908.847566333385,0.05293852761131557,41-50,Q3
+291,Zone 3,13,43,Married,1,123,Some college,No,Male,No,Yes,Yes,Total service,0,25982.41791896598,25058.024234245633,0.12007941555882773,41-50,Q4 (high)
+292,Zone 1,72,63,Married,29,15,Post-undergraduate degree,Yes,Male,No,No,Yes,Plus service,0,28386.994265418085,28194.613688447516,0.007333463887280067,51+,Q1 (low)
+293,Zone 1,30,27,Unmarried,4,47,College degree,No,Female,No,Yes,No,E-service,1,22049.183409887217,0.0,,<=30,Q2
+294,Zone 1,24,43,Unmarried,14,138,College degree,No,Female,No,Yes,No,Plus service,0,25724.12544060835,24967.681439842374,0.12392038823568052,41-50,Q4 (high)
+295,Zone 2,25,51,Married,20,359,Some college,No,Male,Yes,No,Yes,Total service,0,28180.07557869374,27720.110018493797,0.02361549760352033,51+,Q4 (high)
+296,Zone 2,50,52,Unmarried,30,214,Some college,No,Male,Yes,Yes,Yes,Total service,0,27452.143946619173,26654.14106507345,0.06215478925074103,51+,Q4 (high)
+297,Zone 2,28,40,Unmarried,7,64,Did not complete high school,No,Male,No,No,No,Plus service,0,26886.36861151484,25999.832127808462,0.08577602358242553,31-40,Q3
+298,Zone 3,34,51,Unmarried,8,50,College degree,No,Male,Yes,No,No,Basic service,0,24133.665648523634,24239.610113078244,0.15123377073066702,51+,Q3
+299,Zone 1,48,32,Unmarried,2,88,Some college,No,Male,Yes,Yes,Yes,Total service,0,19710.26613442742,23087.48184119881,0.19452578822693878,31-40,Q4 (high)
+300,Zone 2,42,36,Married,8,86,High school degree,No,Female,No,No,No,E-service,0,27750.133259014943,26956.396127310465,0.05117438321525414,31-40,Q4 (high)
+301,Zone 3,67,65,Married,30,17,Did not complete high school,Yes,Female,No,No,Yes,Plus service,0,28392.047225458333,28235.280912945855,0.0059081953436184165,51+,Q1 (low)
+302,Zone 1,17,41,Married,7,25,High school degree,No,Male,No,Yes,Yes,Plus service,0,25959.495187483677,25057.88243608815,0.12033415720187401,41-50,Q1 (low)
+303,Zone 1,29,38,Married,19,46,High school degree,No,Male,No,No,No,E-service,0,28159.24218612695,27646.283780698068,0.026312559560248694,31-40,Q2
+304,Zone 3,66,61,Unmarried,26,361,Did not complete high school,No,Female,No,No,No,E-service,0,28349.50765351737,28024.051119749893,0.013291164133622968,51+,Q4 (high)
+305,Zone 2,1,21,Unmarried,1,18,Some college,No,Female,No,Yes,No,Basic service,1,12582.206859261814,0.0,,<=30,Q1 (low)
+306,Zone 1,28,33,Married,3,14,College degree,No,Male,No,Yes,Yes,Total service,1,25002.109727975305,0.0,,31-40,Q1 (low)
+307,Zone 1,15,35,Married,5,34,Some college,No,Male,No,Yes,No,E-service,1,25626.185450895493,0.0,,31-40,Q2
+308,Zone 2,12,64,Unmarried,13,9,High school degree,Yes,Female,No,Yes,Yes,Plus service,0,27432.17166370584,26716.85423642752,0.05876305252237701,51+,Q1 (low)
+309,Zone 3,48,49,Unmarried,18,39,High school degree,No,Female,Yes,No,Yes,Total service,1,27732.01536282054,0.0,,41-50,Q2
+310,Zone 2,59,25,Married,4,18,Some college,No,Male,No,No,No,Basic service,0,23076.19473287999,24552.770213566888,0.13933383224176166,<=30,Q1 (low)
+311,Zone 3,8,26,Married,1,25,College degree,No,Male,No,Yes,No,Basic service,1,17172.15445443592,0.0,,<=30,Q1 (low)
+312,Zone 1,45,52,Unmarried,15,46,Post-undergraduate degree,No,Female,No,No,No,E-service,1,28105.82344008165,0.0,,51+,Q2
+313,Zone 1,25,39,Married,8,94,College degree,No,Female,No,No,No,E-service,1,27861.870731914212,0.0,,31-40,Q4 (high)
+314,Zone 1,21,44,Married,4,26,Some college,No,Male,Yes,Yes,Yes,Total service,0,24941.117483977192,24311.8732023059,0.14847576660420425,41-50,Q1 (low)
+315,Zone 2,17,68,Married,1,335,Did not complete high school,No,Female,Yes,No,Yes,Total service,0,28083.126862725534,27616.75847793161,0.026969181052713953,51+,Q4 (high)
+316,Zone 2,41,45,Unmarried,14,25,Some college,No,Male,No,Yes,Yes,Basic service,1,22416.511873926793,0.0,,41-50,Q1 (low)
+317,Zone 1,13,45,Married,3,99,Some college,No,Female,Yes,Yes,Yes,Plus service,1,24107.447664406227,0.0,,41-50,Q4 (high)
+318,Zone 2,1,26,Married,3,30,High school degree,No,Female,No,No,No,Basic service,1,23045.082334165345,0.0,,<=30,Q2
+319,Zone 3,3,31,Married,4,35,High school degree,No,Female,Yes,Yes,Yes,Total service,1,22707.43482348592,0.0,,31-40,Q2
+320,Zone 1,23,27,Married,2,51,Post-undergraduate degree,No,Female,Yes,No,No,Basic service,1,20301.11997230145,0.0,,<=30,Q3
+321,Zone 3,26,42,Unmarried,20,49,Some college,No,Male,Yes,Yes,Yes,Total service,1,25546.892871112337,0.0,,41-50,Q3
+322,Zone 1,37,51,Married,15,54,Did not complete high school,No,Male,No,No,No,Plus service,0,28204.652781649453,27700.11836251573,0.024533193736670622,51+,Q3
+323,Zone 3,5,30,Unmarried,3,46,College degree,No,Male,No,Yes,No,E-service,1,22429.65444967593,0.0,,<=30,Q2
+324,Zone 1,32,27,Married,3,91,College degree,No,Female,Yes,Yes,No,Total service,1,21633.095541255138,0.0,,<=30,Q4 (high)
+325,Zone 3,12,22,Unmarried,1,23,College degree,No,Male,No,No,Yes,Basic service,0,18899.57651953663,19795.16200078685,0.3237083126595547,<=30,Q1 (low)
+326,Zone 1,72,54,Married,6,345,Did not complete high school,No,Male,No,No,No,Plus service,0,28065.513528781576,27401.534160092193,0.035368945077015046,51+,Q4 (high)
+327,Zone 3,3,25,Married,2,45,College degree,No,Female,No,Yes,No,Basic service,1,17215.15532832299,0.0,,<=30,Q2
+328,Zone 1,54,43,Unmarried,12,53,High school degree,No,Male,No,No,Yes,Plus service,0,27468.406010794937,26687.78873693941,0.06095605481954047,41-50,Q3
+329,Zone 2,26,26,Unmarried,2,14,High school degree,No,Female,No,Yes,Yes,Total service,1,21252.753459109386,0.0,,<=30,Q1 (low)
+330,Zone 3,14,36,Unmarried,13,67,Post-undergraduate degree,No,Female,No,Yes,No,Basic service,0,20159.86196357132,20805.4372002516,0.28369327904315667,31-40,Q3
+331,Zone 3,22,51,Unmarried,27,49,Some college,No,Male,No,No,Yes,Basic service,0,27624.226714214394,26835.50511960368,0.05512812753980978,51+,Q3
+332,Zone 3,65,47,Married,18,37,Did not complete high school,No,Female,No,No,No,Basic service,0,27510.17688262753,26776.514873472617,0.05778500131897191,41-50,Q2
+333,Zone 3,26,45,Unmarried,18,33,Did not complete high school,No,Male,No,No,No,Basic service,0,26492.46368908231,25625.52481224111,0.09952301161210442,41-50,Q2
+334,Zone 1,20,37,Unmarried,5,46,Some college,No,Female,Yes,Yes,Yes,Total service,0,21671.967354574506,22220.97181318741,0.2283305608271804,31-40,Q2
+335,Zone 2,67,60,Married,32,93,Did not complete high school,No,Male,No,No,No,E-service,0,28395.554218140547,28261.802560611883,0.004986861161871747,51+,Q4 (high)
+336,Zone 1,34,55,Unmarried,2,48,High school degree,No,Male,No,No,No,Basic service,0,25542.411056727316,25047.743827428803,0.12103335435508544,51+,Q3
+337,Zone 1,37,54,Married,35,183,High school degree,No,Male,No,No,No,Plus service,0,28382.979451376053,28239.43891817322,0.005669736705671502,51+,Q4 (high)
+338,Zone 2,22,23,Married,3,16,Did not complete high school,No,Male,No,No,No,Basic service,0,22453.15759217913,22789.52361570328,0.20640128910290823,<=30,Q1 (low)
+339,Zone 2,5,69,Unmarried,0,11,High school degree,Yes,Male,No,No,No,Basic service,0,26766.095960964365,26168.686984818487,0.07749161899013168,51+,Q1 (low)
+340,Zone 1,28,31,Married,0,42,College degree,No,Female,No,No,No,Plus service,0,26449.628050669748,25610.228786059517,0.10012641638957953,31-40,Q2
+341,Zone 1,20,41,Married,7,67,College degree,No,Female,No,No,No,Basic service,0,26014.575918520695,25141.008540283223,0.11735056916486497,41-50,Q3
+342,Zone 3,72,41,Unmarried,20,181,College degree,No,Male,Yes,Yes,No,Total service,0,25418.038065032804,25660.2488367219,0.09838133951053107,41-50,Q4 (high)
+343,Zone 2,30,43,Unmarried,18,53,College degree,No,Male,No,Yes,No,Basic service,0,22943.347560977036,23476.051511650992,0.18009711153509733,41-50,Q3
+344,Zone 3,71,52,Unmarried,17,172,High school degree,No,Male,Yes,Yes,Yes,Total service,0,26290.39064104947,26037.682850374207,0.08459113120407213,51+,Q4 (high)
+345,Zone 2,56,44,Unmarried,24,87,High school degree,No,Male,No,No,Yes,Plus service,0,28036.40860309092,27350.870471186605,0.03711783394012147,41-50,Q4 (high)
+346,Zone 1,8,29,Married,2,21,Post-undergraduate degree,No,Male,No,No,No,Basic service,1,23389.878916177244,0.0,,<=30,Q1 (low)
+347,Zone 2,32,65,Unmarried,6,9,High school degree,Yes,Female,No,Yes,No,E-service,0,27338.73581864484,26470.492569409016,0.06864330752911296,51+,Q1 (low)
+348,Zone 2,46,47,Unmarried,22,144,Some college,No,Female,No,No,Yes,Plus service,1,28052.80581737848,0.0,,41-50,Q4 (high)
+349,Zone 3,60,45,Married,23,117,College degree,No,Male,Yes,Yes,Yes,Total service,0,27276.759951188116,26555.79346083093,0.06575434435761207,41-50,Q4 (high)
+350,Zone 2,42,32,Married,0,59,College degree,No,Female,Yes,Yes,Yes,Total service,0,21957.922639310604,23585.42988945482,0.17578580793417475,31-40,Q3
+351,Zone 3,71,60,Married,39,508,College degree,No,Male,Yes,No,Yes,Total service,0,28389.109758108258,28209.70761252151,0.00680544446538911,51+,Q4 (high)
+352,Zone 2,72,63,Married,40,222,High school degree,Yes,Female,No,No,Yes,Plus service,0,28401.05687611284,28307.149473837355,0.0034218180387886044,51+,Q4 (high)
+353,Zone 3,45,66,Unmarried,11,87,Some college,Yes,Female,No,No,No,Basic service,0,27441.25938686672,26621.745977216502,0.06329715092474941,51+,Q4 (high)
+354,Zone 3,5,31,Unmarried,4,34,Did not complete high school,No,Male,Yes,No,Yes,Plus service,1,23736.883064259182,0.0,,31-40,Q2
+355,Zone 2,17,38,Married,19,18,College degree,No,Female,No,No,No,E-service,0,28159.24218612695,27763.143169769628,0.021831096041445952,31-40,Q1 (low)
+356,Zone 2,70,55,Unmarried,12,65,Some college,No,Male,Yes,No,Yes,Plus service,0,27436.368126255642,26739.11035561826,0.05914456722274142,51+,Q3
+357,Zone 3,57,57,Married,19,130,Some college,No,Female,No,Yes,No,E-service,0,28083.87515082396,27425.62350327307,0.034453467154955564,51+,Q4 (high)
+358,Zone 1,20,33,Unmarried,13,44,Some college,No,Female,No,No,Yes,E-service,0,27275.28664281875,26407.691593409083,0.07058545140674966,31-40,Q2
+359,Zone 1,72,52,Married,21,63,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28295.884652539447,27844.070979598928,0.0196495747351072,51+,Q3
+360,Zone 3,32,50,Unmarried,28,57,College degree,No,Male,No,No,Yes,Plus service,0,28231.818321721174,27787.53700588419,0.021377674959716653,41-50,Q3
+361,Zone 3,22,57,Married,7,264,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28150.79766562454,27686.940019976628,0.02469896295296259,51+,Q4 (high)
+362,Zone 2,6,24,Unmarried,2,28,Did not complete high school,No,Male,No,No,Yes,Plus service,1,24288.94606014302,0.0,,<=30,Q1 (low)
+363,Zone 3,32,23,Married,2,26,Some college,No,Female,Yes,Yes,Yes,Total service,0,20463.930171027507,22480.410925333912,0.21804261959193139,<=30,Q1 (low)
+364,Zone 1,38,33,Unmarried,3,38,College degree,No,Male,No,Yes,No,E-service,0,23022.940032130697,23856.12536814971,0.1656273390906784,31-40,Q2
+365,Zone 1,53,35,Unmarried,15,59,Some college,No,Female,No,No,Yes,Plus service,0,27198.331485296032,26447.722881330952,0.06965378113801479,31-40,Q3
+366,Zone 3,37,76,Unmarried,38,117,College degree,No,Female,No,No,No,Basic service,0,28354.547815701644,28117.618436143213,0.009881429937392494,51+,Q4 (high)
+367,Zone 1,47,35,Married,13,70,College degree,No,Female,Yes,Yes,No,Total service,1,25149.173407202175,0.0,,31-40,Q3
+368,Zone 3,69,59,Unmarried,37,104,High school degree,No,Male,Yes,No,Yes,Plus service,0,28303.20091888829,27867.901150524645,0.018799381655548064,51+,Q4 (high)
+369,Zone 3,63,56,Unmarried,17,71,Some college,No,Female,No,No,No,Basic service,0,27262.409630677997,26563.21246118066,0.0654920572890132,51+,Q3
+370,Zone 1,61,34,Married,0,70,Some college,No,Female,Yes,Yes,Yes,Total service,1,22374.7571758566,0.0,,31-40,Q3
+371,Zone 1,56,38,Married,8,56,College degree,No,Male,No,Yes,No,Total service,0,26317.49195343733,25877.401703918265,0.09045470757307417,31-40,Q3
+372,Zone 3,40,57,Married,18,68,Did not complete high school,No,Male,No,No,No,Plus service,0,28308.281182952273,27951.206419462174,0.015716901423676877,51+,Q3
+373,Zone 2,61,45,Unmarried,21,80,High school degree,No,Female,No,No,No,E-service,0,28105.347928775296,27459.943529043132,0.033247820461029476,41-50,Q3
+374,Zone 2,16,26,Unmarried,7,21,College degree,No,Male,Yes,Yes,Yes,Total service,0,19664.90240639317,20746.047009485726,0.28594276654975226,<=30,Q1 (low)
+375,Zone 2,7,43,Unmarried,4,69,Some college,No,Female,No,No,No,Basic service,0,24122.790176767463,23279.93107876662,0.1871423564503717,41-50,Q3
+376,Zone 3,20,31,Married,10,39,High school degree,No,Female,No,No,No,Basic service,0,25205.445331514904,24481.78770302268,0.14205416634557422,31-40,Q2
+377,Zone 2,35,38,Unmarried,7,90,High school degree,No,Male,No,Yes,No,E-service,0,24683.979431147625,24565.365312793652,0.1390209964834811,31-40,Q4 (high)
+378,Zone 1,60,37,Married,12,64,Post-undergraduate degree,No,Female,No,No,No,E-service,0,27946.884024933355,27225.834299535043,0.04161067215784775,31-40,Q3
+379,Zone 2,47,25,Unmarried,2,28,High school degree,No,Male,Yes,No,Yes,Total service,0,23162.765689707037,24233.737115164837,0.15134781174449774,<=30,Q1 (low)
+380,Zone 2,33,28,Married,3,24,High school degree,No,Female,No,No,No,Basic service,0,23419.782796004234,23841.50474403043,0.16623200827143347,<=30,Q1 (low)
+381,Zone 3,12,34,Unmarried,2,44,High school degree,No,Male,No,No,No,Basic service,0,21973.787341087533,21779.840815422325,0.24557679483732053,31-40,Q2
+382,Zone 1,10,31,Unmarried,0,32,College degree,No,Female,No,Yes,No,E-service,1,21911.24488230498,0.0,,31-40,Q2
+383,Zone 2,69,33,Married,9,52,College degree,No,Female,No,No,Yes,Plus service,0,27393.76517063644,26700.05650781553,0.06055314867905137,31-40,Q3
+384,Zone 1,23,20,Unmarried,1,15,Some college,No,Female,No,No,No,E-service,0,24346.904364764363,23971.032559650877,0.1613720167859558,<=30,Q1 (low)
+385,Zone 1,53,31,Unmarried,10,46,Some college,No,Male,No,Yes,No,E-service,0,24124.18345121179,24784.044645077694,0.13078063671342488,31-40,Q2
+386,Zone 2,60,57,Married,14,107,High school degree,No,Female,No,No,Yes,Plus service,0,28265.6130001485,27781.07307142801,0.02183626199477151,51+,Q4 (high)
+387,Zone 2,33,33,Unmarried,7,56,High school degree,No,Male,No,No,No,Basic service,0,22949.777473744576,23615.364899377662,0.17478030309023884,31-40,Q3
+388,Zone 3,67,40,Married,21,40,College degree,No,Female,Yes,Yes,Yes,Total service,0,26738.26250964367,26241.15508384956,0.07718436739096146,31-40,Q2
+389,Zone 3,15,38,Married,5,56,Some college,No,Male,No,No,Yes,Plus service,0,27413.604675983926,26632.659668911092,0.0620910027366216,31-40,Q3
+390,Zone 3,64,31,Married,5,46,High school degree,No,Female,Yes,Yes,Yes,E-service,0,23001.1218774726,24656.061793702615,0.1354554013915945,31-40,Q2
+391,Zone 2,46,49,Married,13,51,High school degree,No,Male,No,No,No,Basic service,1,27293.413983264058,0.0,,41-50,Q3
+392,Zone 2,72,60,Married,33,12,Did not complete high school,Yes,Male,Yes,No,Yes,Total service,0,28373.57162604388,28119.44214108064,0.009960700891055385,51+,Q1 (low)
+393,Zone 1,61,43,Married,6,34,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,25129.68870279539,0.0,,41-50,Q2
+394,Zone 3,54,27,Unmarried,3,27,High school degree,No,Female,Yes,Yes,No,Total service,0,18755.43669644728,23083.043403689153,0.19457967325583891,<=30,Q1 (low)
+395,Zone 3,28,36,Unmarried,3,42,Some college,No,Female,No,Yes,Yes,Plus service,0,22526.734654897547,23169.77411329456,0.19177233946381522,31-40,Q2
+396,Zone 2,28,38,Unmarried,8,119,Post-undergraduate degree,No,Male,Yes,Yes,No,Total service,1,22608.739156411688,0.0,,31-40,Q4 (high)
+397,Zone 2,32,43,Unmarried,13,146,Did not complete high school,No,Female,No,No,Yes,Plus service,0,27529.425394739777,26684.497711908425,0.06086855411539327,41-50,Q4 (high)
+398,Zone 2,52,46,Unmarried,17,51,High school degree,No,Female,No,No,No,E-service,0,28020.79054082706,27327.625223808667,0.037926019285883905,41-50,Q3
+399,Zone 1,48,62,Unmarried,33,86,Did not complete high school,Yes,Female,Yes,No,Yes,Plus service,0,28288.9709910692,27868.622024483913,0.018681219878057043,51+,Q4 (high)
+400,Zone 3,52,42,Married,17,27,Some college,No,Female,No,Yes,Yes,Plus service,0,27106.330399891718,26367.01295406671,0.07258335938199856,41-50,Q1 (low)
+401,Zone 1,37,43,Unmarried,8,38,Some college,No,Male,No,No,No,E-service,0,27514.353212464463,26673.109309595973,0.06135740496566833,41-50,Q2
+402,Zone 1,41,52,Unmarried,26,928,Some college,No,Male,Yes,No,Yes,Plus service,0,27976.61769568753,27269.730430751682,0.03990656057284647,51+,Q4 (high)
+403,Zone 2,43,27,Married,3,21,High school degree,No,Female,No,No,No,E-service,0,26887.671332019687,26120.943014399665,0.08151347590717195,<=30,Q1 (low)
+404,Zone 3,67,60,Unmarried,24,24,Did not complete high school,No,Female,Yes,No,Yes,Plus service,0,28113.180119271427,27472.77841763279,0.032812935317787284,51+,Q1 (low)
+405,Zone 3,61,52,Married,30,91,Did not complete high school,No,Female,No,No,No,Basic service,0,28139.979247384606,27519.34470098747,0.03113127525045367,51+,Q4 (high)
+406,Zone 3,70,39,Married,20,38,High school degree,No,Female,No,No,No,Plus service,0,28094.014013026605,27443.191584954096,0.03387718504260795,31-40,Q2
+407,Zone 3,44,32,Married,1,96,College degree,No,Female,Yes,Yes,Yes,Total service,0,22202.111288995187,23759.004247407694,0.16921024087517877,31-40,Q4 (high)
+408,Zone 3,46,45,Unmarried,12,96,Some college,No,Male,No,Yes,No,E-service,0,26301.877244729854,25737.665839610876,0.0955691209550592,41-50,Q4 (high)
+409,Zone 3,39,34,Unmarried,2,54,Some college,No,Male,No,No,No,Basic service,0,21973.787341087533,23461.08250553478,0.18053369278764786,31-40,Q3
+410,Zone 2,39,59,Unmarried,20,1668,College degree,No,Female,Yes,Yes,No,E-service,0,27193.339299591433,26354.269776661105,0.07296778126632708,51+,Q4 (high)
+411,Zone 2,50,29,Married,10,53,College degree,No,Female,Yes,No,Yes,Total service,0,26654.453049836866,26019.00821818994,0.08526744457365343,<=30,Q3
+412,Zone 3,5,31,Unmarried,1,21,Some college,No,Female,No,No,No,Basic service,1,21060.730696347746,0.0,,31-40,Q1 (low)
+413,Zone 2,10,34,Unmarried,1,52,Post-undergraduate degree,No,Female,No,Yes,No,E-service,1,22765.125418216627,0.0,,31-40,Q3
+414,Zone 1,72,69,Unmarried,45,17,Some college,Yes,Female,No,No,No,E-service,0,28403.45432086433,28335.870618467015,0.0024294039224745934,51+,Q1 (low)
+415,Zone 2,68,60,Unmarried,40,262,High school degree,No,Female,No,No,Yes,Plus service,0,28382.252406123564,28171.566160241793,0.00813008316878916,51+,Q4 (high)
+416,Zone 3,58,28,Unmarried,5,34,Post-undergraduate degree,No,Female,Yes,Yes,No,E-service,0,19668.668723780993,23500.034986061426,0.1787596817214695,<=30,Q2
+417,Zone 3,18,44,Married,10,107,Did not complete high school,No,Female,No,No,No,Basic service,0,26660.749495619923,25738.05963874789,0.09509046903758545,41-50,Q4 (high)
+418,Zone 1,65,45,Married,25,67,Post-undergraduate degree,No,Female,No,No,No,Plus service,0,28273.861133909453,27794.587344737934,0.021377431249026246,41-50,Q3
+419,Zone 3,8,45,Unmarried,1,37,College degree,No,Male,No,Yes,No,E-service,1,24687.463591332908,0.0,,41-50,Q2
+420,Zone 2,1,20,Unmarried,1,21,High school degree,No,Female,Yes,No,No,Basic service,1,15055.094098580179,0.0,,<=30,Q1 (low)
+421,Zone 3,42,58,Unmarried,7,22,Did not complete high school,No,Female,No,No,No,E-service,0,28030.231798284065,27353.240402901603,0.03692967161013416,51+,Q1 (low)
+422,Zone 1,4,25,Married,3,71,Some college,No,Female,Yes,Yes,No,Basic service,0,14152.044356425624,14798.19248002048,0.5261100328769901,<=30,Q3
+423,Zone 3,17,35,Unmarried,4,77,Some college,No,Female,No,No,Yes,Plus service,0,26091.65631600784,25179.463539314995,0.11579215621615968,31-40,Q3
+424,Zone 2,8,24,Married,1,18,College degree,No,Female,Yes,Yes,Yes,Total service,1,20425.644651762494,0.0,,<=30,Q1 (low)
+425,Zone 1,49,37,Married,17,50,High school degree,No,Female,No,No,No,E-service,0,28094.709824793033,27450.398922953464,0.033521382890622564,31-40,Q3
+426,Zone 1,56,46,Married,21,33,College degree,No,Male,No,Yes,No,E-service,0,27837.070867825503,27081.588994252048,0.046767437815738555,41-50,Q2
+427,Zone 1,62,57,Married,21,94,Did not complete high school,No,Male,No,No,Yes,Total service,0,28358.347310337784,28066.35047137808,0.011795130959498468,51+,Q4 (high)
+428,Zone 2,42,57,Married,25,209,Did not complete high school,No,Female,No,No,No,Basic service,0,28124.380563392468,27518.26996866683,0.031043422462155412,51+,Q4 (high)
+429,Zone 1,13,32,Unmarried,7,31,College degree,No,Male,Yes,No,Yes,Plus service,0,24485.451697761113,23719.68208418565,0.17070837512131964,31-40,Q2
+430,Zone 1,69,46,Married,18,66,High school degree,No,Male,No,No,No,E-service,0,28256.506226299854,27748.05791426141,0.023037617885545925,41-50,Q3
+431,Zone 2,45,59,Unmarried,14,51,Did not complete high school,No,Male,No,No,No,Basic service,0,27231.16441214525,26424.31770396343,0.07046539084609793,51+,Q3
+432,Zone 2,66,42,Married,18,118,High school degree,No,Male,No,No,No,E-service,0,28204.79322754953,27638.600140405993,0.026909839858829776,41-50,Q4 (high)
+433,Zone 2,15,35,Unmarried,10,25,High school degree,No,Male,No,Yes,No,Basic service,1,19060.724255024583,0.0,,31-40,Q1 (low)
+434,Zone 1,41,44,Married,1,59,Some college,No,Female,Yes,Yes,No,E-service,0,24464.345825622968,24620.910996882198,0.13692318530910685,41-50,Q3
+435,Zone 2,11,20,Unmarried,1,20,High school degree,No,Female,Yes,Yes,Yes,Total service,1,16316.123310468509,0.0,,<=30,Q1 (low)
+436,Zone 3,45,30,Married,0,63,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,21526.344940478546,0.0,,<=30,Q3
+437,Zone 1,52,62,Unmarried,23,36,College degree,No,Male,No,No,No,Basic service,0,27876.832561706236,27125.814562237134,0.045157481758463014,51+,Q2
+438,Zone 1,42,56,Unmarried,24,72,College degree,No,Female,Yes,Yes,Yes,Total service,0,27277.76310192952,26449.874910198756,0.06951422193806467,51+,Q3
+439,Zone 2,48,35,Unmarried,11,50,Did not complete high school,No,Male,Yes,No,No,Plus service,0,25569.53785184777,25342.04349055779,0.11013827019566225,31-40,Q3
+440,Zone 3,4,31,Unmarried,5,39,High school degree,No,Male,Yes,Yes,Yes,Total service,1,20308.67225597049,0.0,,31-40,Q2
+441,Zone 3,53,64,Married,10,54,High school degree,No,Female,Yes,Yes,Yes,Total service,0,27499.80185888633,26712.908077132186,0.06004306296463913,51+,Q3
+442,Zone 3,1,59,Unmarried,4,9,Did not complete high school,Yes,Male,No,No,Yes,Plus service,0,27777.03180268433,27705.667538091777,0.02133134710314688,51+,Q1 (low)
+443,Zone 3,19,30,Married,10,33,College degree,No,Male,Yes,Yes,Yes,Total service,0,23820.792141383783,23460.933684444997,0.18072583782522222,<=30,Q2
+444,Zone 2,33,30,Unmarried,11,28,Did not complete high school,No,Male,No,No,Yes,Basic service,0,23263.623376603427,23765.290171123637,0.1691104634830508,<=30,Q1 (low)
+445,Zone 3,42,36,Married,14,44,High school degree,No,Male,No,No,Yes,Plus service,0,27806.541457376134,27028.20272324286,0.048588208429786506,31-40,Q2
+446,Zone 1,60,32,Unmarried,12,34,College degree,No,Female,No,No,No,E-service,0,27133.042183160997,26445.571251132995,0.06975092976222097,31-40,Q2
+447,Zone 2,57,51,Married,7,68,College degree,No,Female,No,No,Yes,Plus service,0,28020.721591486523,27327.347382054162,0.03796379975005737,51+,Q3
+448,Zone 1,64,39,Unmarried,5,37,Did not complete high school,No,Male,No,No,No,Basic service,0,23633.029271704774,24862.423146154368,0.12780315973094514,31-40,Q2
+449,Zone 2,28,20,Married,1,18,Some college,No,Male,Yes,Yes,No,Total service,0,19461.02465713789,21783.207847243262,0.245019573091257,<=30,Q1 (low)
+450,Zone 1,29,35,Married,10,55,High school degree,No,Male,No,No,Yes,Plus service,1,27562.50726715208,0.0,,31-40,Q3
+451,Zone 1,46,31,Married,12,21,Did not complete high school,No,Male,No,No,Yes,Plus service,0,27476.29568485871,26660.73660596126,0.061891442684672504,31-40,Q1 (low)
+452,Zone 1,22,41,Married,9,29,Some college,No,Male,No,No,No,Basic service,1,26263.77972194463,0.0,,41-50,Q1 (low)
+453,Zone 2,10,56,Unmarried,26,9,High school degree,Yes,Male,No,No,No,Basic service,0,27786.59418076531,27275.05232911389,0.0384905340301116,51+,Q1 (low)
+454,Zone 3,50,41,Unmarried,16,138,High school degree,No,Female,No,No,No,E-service,1,27832.17942593365,0.0,,41-50,Q4 (high)
+455,Zone 1,55,65,Unmarried,34,28,College degree,Yes,Female,Yes,No,Yes,Total service,0,28351.278349624972,28052.12687883856,0.012268765327097864,51+,Q1 (low)
+456,Zone 2,15,54,Unmarried,7,62,Did not complete high school,No,Male,No,No,No,Basic service,0,26108.35015676012,25184.209342419046,0.11550213395703457,51+,Q3
+457,Zone 1,31,32,Married,13,37,Some college,No,Female,Yes,Yes,Yes,Total service,0,24713.821276266164,24464.85305490702,0.1427900211632145,31-40,Q2
+458,Zone 3,5,44,Unmarried,5,83,Did not complete high school,No,Female,No,No,No,E-service,1,27377.76263950383,0.0,,41-50,Q3
+459,Zone 2,69,63,Unmarried,28,168,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28343.52795736623,27996.965694867344,0.014251365214564382,51+,Q4 (high)
+460,Zone 2,26,27,Married,4,33,College degree,No,Male,Yes,Yes,Yes,Total service,1,21883.74140131461,0.0,,<=30,Q2
+461,Zone 3,10,33,Married,2,66,Some college,No,Female,No,Yes,Yes,Basic service,1,19271.406548995477,0.0,,31-40,Q3
+462,Zone 1,26,30,Unmarried,9,18,College degree,No,Male,Yes,No,Yes,Total service,1,25289.639194277792,0.0,,<=30,Q1 (low)
+463,Zone 3,25,30,Unmarried,0,20,Did not complete high school,No,Female,No,No,No,Plus service,0,24858.191246957864,24373.513227246694,0.14620091044798644,<=30,Q1 (low)
+464,Zone 3,30,23,Married,4,19,Some college,No,Male,No,Yes,No,E-service,0,23635.749622622894,23830.120282440712,0.16668745153916842,<=30,Q1 (low)
+465,Zone 1,21,39,Married,7,25,High school degree,No,Male,No,No,Yes,Plus service,0,27587.499726879047,26793.826722355083,0.05659458507059478,31-40,Q1 (low)
+466,Zone 1,71,46,Unmarried,27,119,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,26807.746918486264,26317.490703767005,0.0744106095353585,41-50,Q4 (high)
+467,Zone 3,11,48,Married,5,323,College degree,No,Male,No,Yes,Yes,Plus service,1,26448.635203187812,0.0,,41-50,Q4 (high)
+468,Zone 1,24,30,Married,7,45,Did not complete high school,No,Female,No,No,Yes,Basic service,0,24547.809447035186,24137.163047743405,0.15509967855640727,<=30,Q2
+469,Zone 1,65,59,Married,27,197,College degree,No,Male,No,No,No,E-service,0,28385.477885600627,28195.04744150256,0.007304762776417895,51+,Q4 (high)
+470,Zone 1,16,34,Married,13,56,Some college,No,Female,No,No,No,Basic service,1,26012.019751878222,0.0,,31-40,Q3
+471,Zone 3,37,51,Married,26,24,College degree,No,Male,No,No,No,E-service,0,28358.982062639214,28134.67712582987,0.009289296584426121,51+,Q1 (low)
+472,Zone 1,5,30,Unmarried,4,25,Some college,No,Male,No,No,Yes,Plus service,1,25499.067414957648,0.0,,<=30,Q1 (low)
+473,Zone 1,3,55,Married,9,26,Post-undergraduate degree,No,Female,Yes,Yes,No,E-service,1,26853.066027974324,0.0,,51+,Q1 (low)
+474,Zone 1,5,32,Unmarried,6,33,College degree,No,Male,No,Yes,No,Basic service,1,17084.226881489903,0.0,,31-40,Q2
+475,Zone 1,60,44,Married,4,150,High school degree,No,Male,Yes,No,Yes,Total service,0,27259.77612828168,26542.360410385536,0.06624106244560612,41-50,Q4 (high)
+476,Zone 2,19,37,Married,4,99,High school degree,No,Female,No,Yes,No,E-service,1,25728.89396872707,0.0,,31-40,Q4 (high)
+477,Zone 3,54,40,Unmarried,19,50,College degree,No,Female,Yes,Yes,Yes,Total service,0,25125.529257763024,25235.60215495872,0.1140534273685252,31-40,Q3
+478,Zone 2,25,41,Unmarried,3,81,Some college,No,Female,No,No,Yes,Plus service,0,26575.346661240445,25690.090491345065,0.09711506559614846,41-50,Q3
+479,Zone 2,1,36,Unmarried,6,21,Did not complete high school,No,Male,No,No,No,E-service,1,26914.518554260863,0.0,,31-40,Q1 (low)
+480,Zone 3,54,68,Unmarried,7,273,Some college,No,Female,No,Yes,No,Basic service,0,25000.65294341511,25178.80234365678,0.11615148579657131,51+,Q4 (high)
+481,Zone 1,14,31,Married,9,39,Some college,No,Female,No,No,No,Basic service,0,25043.036123663544,24210.056886823415,0.15210567822299725,31-40,Q2
+482,Zone 3,14,28,Married,7,17,High school degree,No,Male,No,No,No,Basic service,1,24227.900527416892,0.0,,<=30,Q1 (low)
+483,Zone 2,10,45,Married,8,115,Some college,No,Female,No,Yes,No,E-service,1,26964.408227928812,0.0,,41-50,Q4 (high)
+484,Zone 1,7,23,Unmarried,3,27,High school degree,No,Female,No,No,Yes,Basic service,0,19724.60781101371,19631.754203830966,0.33052474456530545,<=30,Q1 (low)
+485,Zone 2,33,45,Unmarried,24,35,Did not complete high school,No,Male,No,No,Yes,Plus service,1,28060.500342750325,0.0,,41-50,Q2
+486,Zone 1,3,23,Unmarried,2,20,High school degree,No,Male,Yes,Yes,No,Basic service,0,10175.71908488222,11350.080628489937,0.6651424467748475,<=30,Q1 (low)
+487,Zone 2,56,58,Married,3,92,Did not complete high school,No,Male,No,No,No,Basic service,0,27120.96446640567,26407.67383250971,0.07111771891656149,51+,Q4 (high)
+488,Zone 2,54,56,Unmarried,8,207,High school degree,No,Female,No,No,Yes,Plus service,0,27838.486716888194,27080.05659733572,0.046812346704731334,51+,Q4 (high)
+489,Zone 1,72,55,Married,28,40,Did not complete high school,No,Male,No,No,No,E-service,0,28379.24582231055,28149.06131823735,0.008924392980934948,51+,Q2
+490,Zone 1,18,29,Unmarried,4,40,High school degree,No,Male,No,Yes,Yes,Plus service,0,21285.321393862225,21847.026267592242,0.24286312091429774,<=30,Q2
+491,Zone 3,25,29,Unmarried,9,55,College degree,No,Male,No,No,No,Basic service,1,22620.504201406202,0.0,,<=30,Q3
+492,Zone 1,42,62,Unmarried,26,26,Did not complete high school,Yes,Female,No,No,No,Basic service,0,27983.646892836285,27278.994370871987,0.03958546669158314,51+,Q1 (low)
+493,Zone 3,4,37,Unmarried,2,41,High school degree,No,Male,No,Yes,No,Basic service,0,17176.386603241026,17143.507750981702,0.43107275089489006,31-40,Q2
+494,Zone 2,12,50,Married,16,203,College degree,No,Male,No,No,No,Basic service,1,27544.65887234256,0.0,,41-50,Q4 (high)
+495,Zone 2,53,64,Married,17,380,High school degree,No,Female,No,No,Yes,Plus service,0,28345.362483228946,28034.28452937496,0.012885466423677272,51+,Q4 (high)
+496,Zone 2,13,38,Married,8,104,College degree,No,Male,Yes,Yes,Yes,Total service,1,24741.857146471037,0.0,,31-40,Q4 (high)
+497,Zone 3,18,31,Married,12,24,Some college,No,Male,No,No,No,E-service,0,27735.99299750331,27034.081063609414,0.047778441384648596,31-40,Q1 (low)
+498,Zone 3,67,42,Married,20,81,Some college,No,Female,Yes,No,Yes,Total service,0,27986.3711447649,27286.31182840952,0.03947126701150272,41-50,Q3
+499,Zone 2,6,24,Unmarried,2,17,Did not complete high school,No,Male,No,No,No,Plus service,0,24288.94606014302,23445.354245793642,0.18063762847149778,<=30,Q1 (low)
+500,Zone 1,25,46,Unmarried,13,45,Did not complete high school,No,Female,Yes,No,Yes,Plus service,0,26917.075137697386,26014.482693004575,0.08516686535948348,41-50,Q2
+501,Zone 2,15,39,Unmarried,19,32,High school degree,No,Male,Yes,No,No,E-service,1,27299.588647509594,0.0,,31-40,Q2
+502,Zone 3,32,35,Unmarried,12,57,College degree,No,Male,No,No,No,E-service,0,27326.809512156295,26457.74240768575,0.06910747699560793,31-40,Q3
+503,Zone 2,22,39,Unmarried,0,63,College degree,No,Male,No,Yes,No,E-service,1,23492.030235663282,0.0,,31-40,Q3
+504,Zone 2,8,22,Unmarried,3,25,College degree,No,Male,Yes,No,Yes,Plus service,0,21740.997328630132,21281.9236733149,0.26509503969298154,<=30,Q1 (low)
+505,Zone 1,3,31,Married,4,22,Did not complete high school,No,Male,No,Yes,No,Basic service,1,19352.236121614573,0.0,,31-40,Q1 (low)
+506,Zone 2,32,54,Unmarried,6,155,High school degree,No,Male,No,No,No,Basic service,0,25979.85507918313,25304.089239953995,0.11150548161604745,51+,Q4 (high)
+507,Zone 1,49,54,Unmarried,24,30,High school degree,No,Male,No,No,Yes,E-service,0,28285.66175513544,27856.722582510763,0.019107109444125414,51+,Q2
+508,Zone 2,2,28,Unmarried,7,46,Some college,No,Female,No,No,No,Total service,0,26268.117061527573,25901.24702981769,0.08616927132386676,<=30,Q2
+509,Zone 1,39,47,Unmarried,1,68,College degree,No,Female,No,Yes,No,E-service,1,24983.251644481366,0.0,,41-50,Q3
+510,Zone 1,42,33,Unmarried,2,67,High school degree,No,Male,No,No,No,E-service,0,26219.127483850498,25627.4675756841,0.09961149470825192,31-40,Q3
+511,Zone 1,28,36,Unmarried,3,69,Some college,No,Male,Yes,No,Yes,Total service,0,25156.013897529883,24655.055122911413,0.13565569038915082,31-40,Q3
+512,Zone 2,41,46,Married,14,47,High school degree,No,Male,Yes,No,Yes,Total service,0,27896.993219639757,27151.676554814512,0.04413934233146699,41-50,Q2
+513,Zone 3,67,50,Married,31,83,High school degree,No,Male,No,No,No,E-service,0,28375.286442287197,28135.490323836704,0.009388226093681284,41-50,Q3
+514,Zone 1,38,40,Unmarried,15,34,High school degree,No,Female,No,Yes,No,E-service,0,26144.319054026684,25517.12851969099,0.1036634115368189,31-40,Q2
+515,Zone 2,18,38,Unmarried,8,45,High school degree,No,Female,Yes,Yes,Yes,Total service,1,22608.739156411688,0.0,,31-40,Q2
+516,Zone 2,6,42,Married,17,29,High school degree,No,Female,Yes,No,Yes,Total service,0,27880.128845113584,27557.74499981457,0.027924762453803154,41-50,Q1 (low)
+517,Zone 2,4,36,Unmarried,0,21,High school degree,No,Female,No,No,No,Basic service,0,21904.58457697,21202.502389452256,0.2682795522915161,31-40,Q1 (low)
+518,Zone 1,13,23,Married,3,30,Some college,No,Female,Yes,Yes,Yes,Total service,0,20734.917812685635,21050.717699396413,0.2740929183205384,<=30,Q2
+519,Zone 1,20,35,Unmarried,0,78,College degree,No,Male,Yes,Yes,Yes,Total service,1,19874.14573480586,0.0,,31-40,Q3
+520,Zone 1,34,49,Married,27,61,Some college,No,Female,No,No,Yes,Plus service,0,28325.86884502824,28031.21022483128,0.012860832966181457,41-50,Q3
+521,Zone 1,46,29,Married,4,90,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,0,22303.18742380714,23872.962639336154,0.1648948166631855,<=30,Q4 (high)
+522,Zone 1,48,41,Unmarried,21,43,High school degree,No,Male,No,No,No,E-service,0,28011.74832259561,27315.789109715144,0.03832182554433772,41-50,Q2
+523,Zone 3,69,61,Married,12,301,High school degree,No,Male,Yes,No,Yes,Plus service,0,28096.388193419058,27446.46114632298,0.03375757674551405,51+,Q4 (high)
+524,Zone 1,32,34,Married,7,32,High school degree,No,Male,No,No,No,Basic service,0,25137.88660207858,24747.58386090554,0.13221185013286652,31-40,Q2
+525,Zone 1,29,29,Unmarried,9,41,High school degree,No,Male,No,No,Yes,E-service,0,26620.42265993707,25766.562774690457,0.09437529558070334,<=30,Q2
+526,Zone 3,55,52,Unmarried,22,127,Did not complete high school,No,Female,Yes,No,No,E-service,0,28000.52700004915,27297.184264535204,0.0390323066721866,51+,Q4 (high)
+527,Zone 3,72,60,Married,36,271,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28394.574054794302,28248.010220940305,0.005473635830287815,51+,Q4 (high)
+528,Zone 3,29,26,Unmarried,1,32,Some college,No,Female,Yes,No,No,Basic service,1,16665.835976409297,0.0,,<=30,Q2
+529,Zone 2,50,25,Married,1,36,College degree,No,Female,Yes,No,Yes,Total service,0,24989.5987050538,25091.351205849925,0.11940063971633896,<=30,Q2
+530,Zone 3,35,50,Married,11,293,Some college,No,Male,No,No,No,Basic service,1,27208.90805152089,0.0,,41-50,Q4 (high)
+531,Zone 3,11,63,Unmarried,9,41,Some college,No,Male,No,Yes,No,Basic service,1,24602.747269780208,0.0,,51+,Q2
+532,Zone 1,9,29,Unmarried,9,39,Some college,No,Female,No,No,No,Basic service,0,22620.504201406202,22046.950167416242,0.2351292395651623,<=30,Q2
+533,Zone 2,51,48,Unmarried,27,58,Did not complete high school,No,Male,No,No,Yes,Plus service,1,28186.47316537004,0.0,,41-50,Q3
+534,Zone 1,33,34,Married,2,28,Did not complete high school,No,Female,No,Yes,No,E-service,0,25027.575382140993,24706.848762401947,0.1337347164091518,31-40,Q1 (low)
+535,Zone 1,25,20,Unmarried,0,15,High school degree,No,Male,No,No,Yes,Plus service,0,23177.95860656904,23357.832100815573,0.18464417250595266,<=30,Q1 (low)
+536,Zone 3,31,34,Unmarried,9,105,College degree,No,Female,No,No,No,Plus service,0,26573.25283162054,25746.89967706528,0.0951300678956375,31-40,Q4 (high)
+537,Zone 2,67,40,Married,10,80,College degree,No,Female,Yes,Yes,Yes,Total service,0,25354.539671255043,25560.208133844524,0.10206328005820298,31-40,Q3
+538,Zone 3,55,45,Unmarried,8,36,High school degree,No,Male,Yes,No,Yes,Plus service,0,26308.568990411008,25859.700792353422,0.09110259120690156,41-50,Q2
+539,Zone 3,19,50,Unmarried,7,112,College degree,No,Female,Yes,No,No,Total service,0,27081.141799784305,26187.692123816767,0.0785853297230601,41-50,Q4 (high)
+540,Zone 1,39,34,Married,11,55,College degree,No,Female,Yes,Yes,Yes,Total service,0,24664.319785596876,24666.633180854064,0.13522593575095676,31-40,Q3
+541,Zone 2,52,35,Married,8,40,College degree,No,Male,Yes,No,Yes,Plus service,0,26517.56596896798,25951.04464666116,0.08775692690882264,31-40,Q2
+542,Zone 3,55,37,Married,15,23,High school degree,No,Female,No,No,Yes,Plus service,0,27882.813942997785,27136.853163551754,0.044777948349742136,31-40,Q1 (low)
+543,Zone 2,25,62,Unmarried,27,28,College degree,Yes,Female,Yes,No,Yes,Total service,1,28271.536502167393,0.0,,51+,Q1 (low)
+544,Zone 3,33,58,Unmarried,12,21,High school degree,Yes,Female,No,No,No,Basic service,0,27000.019033749984,26138.00556566669,0.08079564597420119,51+,Q1 (low)
+545,Zone 2,48,35,Unmarried,5,63,College degree,No,Male,No,No,Yes,Plus service,1,26215.733797293833,0.0,,31-40,Q3
+546,Zone 2,48,31,Married,12,52,College degree,No,Male,Yes,Yes,Yes,Total service,0,24376.848714973847,24765.78886253068,0.13148906413919725,31-40,Q3
+547,Zone 2,49,57,Unmarried,3,189,Did not complete high school,No,Female,No,No,No,Basic service,0,25924.33311633195,25554.06857519425,0.10232239233006235,51+,Q4 (high)
+548,Zone 3,54,32,Married,0,50,Did not complete high school,No,Male,No,No,Yes,Plus service,1,26543.926654702806,0.0,,31-40,Q3
+549,Zone 1,45,32,Married,9,23,Did not complete high school,No,Male,No,No,No,Basic service,0,25183.034026388537,25079.788810925576,0.11984425872351512,31-40,Q1 (low)
+550,Zone 3,4,37,Married,1,33,High school degree,No,Female,No,Yes,No,Basic service,1,19966.19802762011,0.0,,31-40,Q2
+551,Zone 3,49,27,Married,3,29,Some college,No,Female,Yes,Yes,No,E-service,1,21707.12484503487,0.0,,<=30,Q1 (low)
+552,Zone 2,23,35,Unmarried,2,96,Some college,No,Male,Yes,Yes,Yes,Total service,1,20429.41494004987,0.0,,31-40,Q4 (high)
+553,Zone 2,31,44,Unmarried,23,80,Post-undergraduate degree,No,Male,No,Yes,No,E-service,1,27262.938232801076,0.0,,41-50,Q3
+554,Zone 2,55,44,Married,2,68,High school degree,No,Male,No,No,Yes,Plus service,0,27547.419779829826,26767.084101025695,0.058093707468822586,41-50,Q3
+555,Zone 1,9,28,Unmarried,7,30,Did not complete high school,No,Female,No,No,No,Basic service,0,21934.36593540221,21510.87238541907,0.25610160046999664,<=30,Q2
+556,Zone 2,55,57,Married,25,34,High school degree,No,Male,No,No,No,Basic service,0,28124.380563392468,27495.75151770605,0.03194256036024823,51+,Q2
+557,Zone 1,34,30,Unmarried,3,35,High school degree,No,Female,Yes,No,Yes,Plus service,0,23346.48282330014,23846.008424144376,0.16605228575290154,<=30,Q2
+558,Zone 1,10,23,Unmarried,4,36,High school degree,No,Male,No,No,Yes,Plus service,0,24500.795376503425,23659.63870845635,0.17282081646490277,<=30,Q2
+559,Zone 2,62,76,Unmarried,20,35,Some college,Yes,Female,No,No,No,E-service,0,28378.118213340425,28158.38294746437,0.00857620551813898,51+,Q2
+560,Zone 2,51,36,Unmarried,13,62,Some college,No,Male,Yes,Yes,Yes,Total service,0,23343.49249656445,24425.85801452125,0.14413028683388662,31-40,Q3
+561,Zone 1,65,48,Unmarried,28,94,Did not complete high school,No,Male,No,No,No,E-service,0,28272.461854872578,27791.06583206206,0.02150200379455869,41-50,Q4 (high)
+562,Zone 3,53,33,Unmarried,1,60,Did not complete high school,No,Male,Yes,No,Yes,Total service,0,24358.61514802036,24879.88991285716,0.12722303416019753,31-40,Q3
+563,Zone 1,23,35,Unmarried,4,118,High school degree,No,Male,Yes,Yes,No,Basic service,1,13887.681181350781,0.0,,31-40,Q4 (high)
+564,Zone 3,1,30,Unmarried,3,135,College degree,No,Male,No,Yes,No,Basic service,1,15617.424066982727,0.0,,<=30,Q4 (high)
+565,Zone 3,66,55,Unmarried,20,80,High school degree,No,Female,No,No,Yes,Plus service,0,28167.779848051767,27567.41224766959,0.0294399577409844,51+,Q3
+566,Zone 3,8,27,Married,0,21,Some college,No,Female,No,Yes,No,E-service,0,23518.6621484894,22750.43793550076,0.20771618673443304,<=30,Q1 (low)
+567,Zone 3,18,28,Married,3,22,Did not complete high school,No,Female,No,No,No,Basic service,0,23419.782796004234,23146.526504819256,0.1927376291863463,<=30,Q1 (low)
+568,Zone 3,36,32,Married,3,63,College degree,No,Male,No,Yes,No,E-service,0,24906.845057860948,24716.52844194255,0.13337208581407956,31-40,Q3
+569,Zone 1,13,40,Unmarried,16,142,High school degree,No,Female,No,No,No,Basic service,1,25701.693238234497,0.0,,31-40,Q4 (high)
+570,Zone 3,4,44,Unmarried,15,32,Some college,No,Female,Yes,Yes,Yes,Plus service,1,24241.02891980054,0.0,,41-50,Q2
+571,Zone 3,20,32,Unmarried,10,19,Some college,No,Male,No,Yes,No,E-service,0,24288.82249756997,23819.098283274576,0.16710621740810794,31-40,Q1 (low)
+572,Zone 1,66,39,Married,12,60,College degree,No,Male,Yes,Yes,Yes,Total service,0,25527.060268414145,25618.81626861303,0.0999157934344117,31-40,Q3
+573,Zone 3,67,47,Married,7,97,Did not complete high school,No,Male,No,No,Yes,Plus service,0,27905.59091814115,27183.931058542377,0.043137109875108215,41-50,Q4 (high)
+574,Zone 1,11,24,Married,0,31,High school degree,No,Female,Yes,Yes,Yes,Total service,1,20149.932811606617,0.0,,<=30,Q2
+575,Zone 1,6,26,Unmarried,7,30,Some college,No,Female,No,Yes,No,Basic service,1,15792.635524438858,0.0,,<=30,Q2
+576,Zone 2,13,23,Married,4,31,Did not complete high school,No,Female,Yes,Yes,No,Basic service,0,13927.094675114637,17207.358656891018,0.4273164996049631,<=30,Q2
+577,Zone 2,2,29,Married,3,44,High school degree,No,Female,Yes,Yes,Yes,Total service,1,22061.127009175707,0.0,,<=30,Q2
+578,Zone 1,4,40,Unmarried,12,38,High school degree,No,Male,No,No,No,Basic service,0,25091.336602298623,24363.13596881634,0.1449985981580848,31-40,Q2
+579,Zone 1,34,63,Married,10,23,High school degree,No,Female,Yes,Yes,Yes,Total service,0,27446.106517600376,26591.55998453745,0.06427414492198491,51+,Q1 (low)
+580,Zone 1,13,34,Married,6,37,Some college,No,Male,No,No,No,Plus service,0,27242.68109952917,26448.48800455421,0.06862319569770614,31-40,Q2
+581,Zone 2,37,40,Married,14,26,High school degree,No,Male,No,No,No,E-service,0,28084.102806757415,27459.93409975516,0.03306319085202292,31-40,Q1 (low)
+582,Zone 1,45,30,Married,8,38,High school degree,No,Male,No,No,Yes,Plus service,0,27131.277844461234,26337.1354927181,0.07363807119464993,<=30,Q2
+583,Zone 2,71,70,Unmarried,30,153,Some college,Yes,Female,No,No,Yes,Plus service,0,28378.39146297794,28145.821683305465,0.009035680523340806,51+,Q4 (high)
+584,Zone 1,35,40,Unmarried,5,49,Did not complete high school,No,Female,No,No,No,Basic service,0,23809.448456709346,24109.586051042384,0.1561140743379429,31-40,Q3
+585,Zone 3,44,41,Unmarried,21,51,Some college,No,Male,No,Yes,No,Basic service,0,23226.930293504774,24160.568166040972,0.15411870791591387,41-50,Q3
+586,Zone 3,44,45,Married,19,88,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28183.99342097223,27630.53470893486,0.02707210504929214,41-50,Q4 (high)
+587,Zone 1,26,41,Married,20,19,Did not complete high school,No,Female,No,No,No,Basic service,0,27302.04838694104,26422.939673566096,0.07024479476802392,41-50,Q1 (low)
+588,Zone 2,42,46,Married,9,31,Did not complete high school,No,Female,No,No,No,Basic service,0,26733.30415712303,25991.31375621811,0.08625048852994677,41-50,Q2
+589,Zone 2,41,47,Married,6,90,High school degree,No,Male,No,Yes,No,Basic service,1,23357.959182554903,0.0,,41-50,Q4 (high)
+590,Zone 1,31,24,Married,3,14,Did not complete high school,No,Male,No,No,No,Basic service,0,22654.386593164556,23383.365345561142,0.18360273463361376,<=30,Q1 (low)
+591,Zone 3,62,63,Unmarried,43,341,High school degree,No,Male,Yes,Yes,No,Plus service,1,28156.246125234724,0.0,,51+,Q4 (high)
+592,Zone 1,12,23,Married,2,24,College degree,No,Female,Yes,Yes,Yes,Total service,0,20463.930171027507,20769.792570962833,0.28517055981466155,<=30,Q1 (low)
+593,Zone 2,45,49,Married,27,81,High school degree,No,Female,No,No,Yes,Plus service,0,28325.86884502824,27988.62737783693,0.014442443880800182,41-50,Q3
+594,Zone 1,47,34,Married,4,63,High school degree,No,Female,No,No,No,Basic service,0,24626.949920016992,24854.05612302213,0.1282134702087835,31-40,Q3
+595,Zone 2,23,22,Married,1,27,Did not complete high school,No,Male,No,No,Yes,Plus service,0,25582.693181061855,24838.947822501792,0.1287131793976305,<=30,Q1 (low)
+596,Zone 3,39,34,Unmarried,4,20,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,20738.621650548066,22989.309351810953,0.19843786241576067,31-40,Q1 (low)
+597,Zone 2,19,26,Unmarried,2,48,Some college,No,Male,Yes,No,Yes,Plus service,0,22338.583605284344,22531.72230277464,0.2163548698928781,<=30,Q3
+598,Zone 1,13,54,Unmarried,12,121,College degree,No,Male,No,No,Yes,Plus service,0,27926.605956760053,27417.066185100808,0.03376025025595364,51+,Q4 (high)
+599,Zone 2,5,33,Unmarried,6,39,Some college,No,Male,No,No,Yes,Total service,1,26635.642219138615,0.0,,31-40,Q2
+600,Zone 2,11,19,Unmarried,0,21,High school degree,No,Male,No,No,No,Basic service,1,17831.959756288503,0.0,,<=30,Q1 (low)
+601,Zone 3,4,32,Unmarried,2,53,College degree,No,Male,No,No,No,Basic service,1,21542.750381403526,0.0,,31-40,Q3
+602,Zone 3,17,42,Unmarried,8,58,Did not complete high school,No,Male,Yes,Yes,No,E-service,1,23440.38928399877,0.0,,41-50,Q3
+603,Zone 2,7,27,Unmarried,3,39,Some college,No,Male,No,No,Yes,Basic service,1,20676.81619866243,0.0,,<=30,Q2
+604,Zone 1,19,65,Unmarried,3,108,Did not complete high school,No,Male,No,No,Yes,Plus service,0,27942.88995107806,27343.110997464402,0.036765934283060187,51+,Q4 (high)
+605,Zone 2,32,34,Married,0,38,Did not complete high school,No,Male,No,No,No,E-service,0,27146.260167912795,26272.436659279156,0.07586523653837385,31-40,Q2
+606,Zone 2,53,51,Unmarried,31,245,College degree,No,Male,No,No,No,E-service,0,28326.035625915523,27966.883647643976,0.015251053341924226,51+,Q4 (high)
+607,Zone 1,51,38,Unmarried,19,51,Did not complete high school,No,Female,Yes,No,Yes,Plus service,0,26835.698438195184,26155.551470632312,0.08028289813574163,31-40,Q3
+608,Zone 1,35,34,Unmarried,7,78,College degree,No,Female,No,No,No,Basic service,0,23141.13479088973,23789.486708490578,0.16817501743218555,31-40,Q3
+609,Zone 1,3,31,Married,4,23,College degree,No,Male,Yes,No,Yes,Total service,1,26171.26620001999,0.0,,31-40,Q1 (low)
+610,Zone 1,22,48,Unmarried,7,88,College degree,No,Male,No,Yes,No,Basic service,1,21319.588353832954,0.0,,41-50,Q4 (high)
+611,Zone 3,17,21,Married,0,25,High school degree,No,Female,No,No,Yes,Plus service,0,25301.401169645073,24488.868711298714,0.14169838983593375,<=30,Q1 (low)
+612,Zone 2,68,39,Unmarried,20,73,High school degree,No,Female,No,No,No,E-service,0,27921.132082447737,27204.56769805291,0.04240060948351787,31-40,Q3
+613,Zone 2,27,41,Married,7,62,College degree,No,Female,No,No,No,Plus service,0,27679.472301497637,26882.078633095512,0.05360741467399899,41-50,Q3
+614,Zone 3,68,52,Married,8,456,Some college,No,Female,No,No,Yes,Plus service,0,28072.969953188585,27409.95184561278,0.03505683906069401,51+,Q4 (high)
+615,Zone 3,56,42,Married,10,24,High school degree,No,Male,No,No,Yes,Plus service,0,27855.116642303856,27103.587109819666,0.04597728212683805,41-50,Q1 (low)
+616,Zone 3,11,32,Unmarried,8,23,High school degree,No,Female,No,Yes,No,Basic service,0,17695.862323159065,18912.43277343615,0.35894783063018043,31-40,Q1 (low)
+617,Zone 3,5,47,Unmarried,7,46,Did not complete high school,No,Female,No,No,Yes,Basic service,1,25255.233906787827,0.0,,41-50,Q2
+618,Zone 3,16,50,Unmarried,5,263,High school degree,No,Female,No,No,Yes,Plus service,0,27405.287283645845,26607.03437608304,0.06309528819362331,41-50,Q4 (high)
+619,Zone 2,59,30,Unmarried,2,34,College degree,No,Female,Yes,No,No,E-service,0,24113.449664434473,24920.885978079248,0.12566878984694152,<=30,Q2
+620,Zone 1,60,64,Unmarried,14,33,High school degree,Yes,Male,Yes,No,Yes,Total service,0,28059.687920437624,27386.866273587268,0.03585103954985136,51+,Q2
+621,Zone 3,55,47,Unmarried,11,37,Did not complete high school,No,Male,No,No,No,Plus service,0,27611.557880409764,26830.559693258623,0.05580182392037625,41-50,Q2
+622,Zone 1,18,56,Unmarried,22,296,High school degree,No,Male,No,No,No,Basic service,0,27585.619698332735,26821.09400343605,0.055459684706975376,51+,Q4 (high)
+623,Zone 2,16,22,Unmarried,0,26,Some college,No,Female,No,No,No,E-service,1,24480.2866240675,0.0,,<=30,Q1 (low)
+624,Zone 1,35,57,Married,32,47,College degree,No,Male,No,Yes,No,E-service,0,28300.029047397384,27948.47473563233,0.01576323653404499,51+,Q2
+625,Zone 3,31,23,Married,1,31,Some college,No,Female,Yes,Yes,Yes,Total service,1,20188.786489181915,0.0,,<=30,Q2
+626,Zone 2,20,49,Married,5,264,High school degree,No,Female,No,No,No,Basic service,0,26587.894104486684,25669.37165052694,0.09772239936216309,41-50,Q4 (high)
+627,Zone 2,16,27,Unmarried,5,41,College degree,No,Female,Yes,Yes,Yes,Total service,1,19338.51538437911,0.0,,<=30,Q2
+628,Zone 2,69,48,Married,27,55,High school degree,No,Male,No,No,Yes,Plus service,0,28319.106282026165,27915.060103505428,0.01713547910635882,41-50,Q3
+629,Zone 3,69,66,Married,31,49,High school degree,No,Male,No,No,No,Basic service,0,28321.299901504244,27921.899191735854,0.01689437051970788,51+,Q3
+630,Zone 2,27,24,Married,3,26,Did not complete high school,No,Female,No,No,No,Basic service,1,22654.386593164556,0.0,,<=30,Q1 (low)
+631,Zone 3,48,39,Unmarried,20,110,College degree,No,Male,No,No,Yes,Plus service,0,27720.91486382546,26929.538509140206,0.05219258872665278,31-40,Q4 (high)
+632,Zone 1,18,52,Married,20,66,Did not complete high school,No,Female,No,Yes,Yes,Basic service,0,26361.479636430366,25440.82256239372,0.10610779334951714,51+,Q3
+633,Zone 2,24,40,Married,4,39,Some college,No,Female,No,No,Yes,Plus service,0,27459.966155383743,26612.61702176797,0.0632802007973029,31-40,Q2
+634,Zone 2,17,42,Unmarried,6,31,High school degree,No,Male,Yes,No,No,Total service,1,26293.77520059764,0.0,,41-50,Q2
+635,Zone 2,9,24,Married,3,26,College degree,No,Female,No,No,Yes,Basic service,0,22654.386593164556,22073.982724306636,0.2340745315703795,<=30,Q1 (low)
+636,Zone 2,15,46,Unmarried,5,232,College degree,No,Female,Yes,Yes,Yes,Total service,1,23471.476943525387,0.0,,41-50,Q4 (high)
+637,Zone 1,62,37,Married,10,43,College degree,No,Female,No,No,No,E-service,0,27872.97797785056,27135.539764758232,0.04485576861703988,31-40,Q2
+638,Zone 1,9,41,Unmarried,12,39,College degree,No,Male,Yes,Yes,No,Basic service,1,17973.22770995972,0.0,,41-50,Q2
+639,Zone 2,71,41,Married,10,73,High school degree,No,Female,No,No,Yes,Plus service,0,27819.42834687827,27094.865625193535,0.046341939222996675,41-50,Q3
+640,Zone 2,62,59,Married,37,74,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28394.763362729125,28262.092024100468,0.004968209450613048,51+,Q3
+641,Zone 2,20,38,Unmarried,19,237,College degree,No,Male,No,Yes,Yes,Total service,0,26381.7668000699,25472.14067236562,0.10503040617028658,31-40,Q4 (high)
+642,Zone 1,19,33,Married,11,22,Did not complete high school,No,Male,No,No,No,Plus service,0,27520.255776185626,26722.320410443896,0.059090269314582056,31-40,Q1 (low)
+643,Zone 2,49,61,Married,28,21,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28380.40249780558,28196.035441277698,0.007224673993524666,51+,Q1 (low)
+644,Zone 3,3,64,Unmarried,3,9,High school degree,Yes,Male,No,No,No,Basic service,1,26635.35000095871,0.0,,51+,Q1 (low)
+645,Zone 1,33,36,Unmarried,2,41,Post-undergraduate degree,No,Male,Yes,Yes,No,Basic service,1,13532.472516451624,0.0,,31-40,Q2
+646,Zone 2,38,44,Unmarried,1,50,College degree,No,Female,No,Yes,No,E-service,1,24533.35693192569,0.0,,41-50,Q3
+647,Zone 3,42,48,Married,14,27,Some college,No,Female,Yes,No,Yes,Total service,0,27958.633580517202,27240.77494989505,0.04095432409977928,41-50,Q1 (low)
+648,Zone 1,11,26,Unmarried,2,53,Some college,No,Male,Yes,Yes,Yes,Total service,1,18202.46117427008,0.0,,<=30,Q3
+649,Zone 3,27,28,Married,0,58,Some college,No,Male,No,No,No,Plus service,0,26145.137711450272,25348.072187132406,0.1098151170249081,<=30,Q3
+650,Zone 3,23,50,Unmarried,1,151,College degree,No,Female,No,No,No,Basic service,0,24682.708069062275,24193.111056776244,0.15298095592929994,41-50,Q4 (high)
+651,Zone 2,4,38,Married,13,54,High school degree,No,Male,Yes,No,Yes,Plus service,0,27213.78142846834,26792.262408686373,0.05447197558724326,31-40,Q3
+652,Zone 3,36,42,Unmarried,5,31,Did not complete high school,No,Female,No,No,No,Basic service,1,24149.890196124452,0.0,,41-50,Q2
+653,Zone 2,37,42,Unmarried,10,115,Did not complete high school,No,Female,No,No,Yes,Plus service,0,27274.686294231506,26422.13244401047,0.0704748656542108,41-50,Q4 (high)
+654,Zone 3,24,58,Married,30,24,Did not complete high school,No,Male,No,No,No,Basic service,0,28233.591135907984,27847.66878499582,0.01910965388719954,51+,Q1 (low)
+655,Zone 3,4,24,Unmarried,1,17,High school degree,No,Male,No,No,No,Basic service,1,19399.06889367331,0.0,,<=30,Q1 (low)
+656,Zone 3,54,33,Unmarried,5,47,High school degree,No,Female,No,No,No,Plus service,0,25999.180986446878,25671.61005868104,0.09799935420659855,31-40,Q2
+657,Zone 3,7,49,Unmarried,8,36,Did not complete high school,No,Female,No,No,Yes,Plus service,1,27538.86606510814,0.0,,41-50,Q2
+658,Zone 1,10,28,Unmarried,9,75,College degree,No,Male,Yes,Yes,Yes,Total service,1,20695.628313024125,0.0,,<=30,Q3
+659,Zone 3,24,35,Married,10,41,Post-undergraduate degree,No,Female,No,Yes,No,E-service,0,26283.67064716633,25422.71066794324,0.10698672241586327,31-40,Q2
+660,Zone 3,12,31,Unmarried,8,18,College degree,No,Male,No,Yes,No,Basic service,1,17433.827454124737,0.0,,31-40,Q1 (low)
+661,Zone 2,45,54,Unmarried,25,171,Some college,No,Female,No,No,Yes,Plus service,0,28238.323215625234,27748.102918371183,0.022914897682494106,51+,Q4 (high)
+662,Zone 3,59,55,Married,29,42,Some college,No,Female,No,No,No,E-service,0,28381.977366681593,28184.567100640747,0.007655381855199428,51+,Q2
+663,Zone 1,3,21,Married,1,36,Some college,No,Female,No,No,No,Basic service,0,21539.23944381116,20864.544900030673,0.2818172280362461,<=30,Q2
+664,Zone 3,8,35,Unmarried,6,31,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,21489.058568848584,0.0,,31-40,Q2
+665,Zone 1,16,59,Unmarried,5,207,High school degree,No,Female,No,No,Yes,Total service,0,27986.276362768705,27460.162280691944,0.03244591208314129,51+,Q4 (high)
+666,Zone 3,32,33,Unmarried,1,38,Did not complete high school,No,Female,No,No,No,Basic service,0,21507.02214463411,22916.772030374774,0.20134915158519473,31-40,Q2
+667,Zone 1,8,49,Unmarried,14,134,College degree,No,Female,Yes,Yes,Yes,Total service,1,25549.79805789971,0.0,,41-50,Q4 (high)
+668,Zone 1,9,28,Married,8,28,Some college,No,Male,No,Yes,No,E-service,1,25164.846582648715,0.0,,<=30,Q1 (low)
+669,Zone 2,12,19,Married,0,15,High school degree,No,Female,No,No,No,E-service,0,25749.796735206928,24830.669786337723,0.1285315588566962,<=30,Q1 (low)
+670,Zone 2,24,43,Married,15,48,College degree,No,Male,Yes,Yes,Yes,Total service,0,26372.813667603932,25500.103786157022,0.10411779695363421,41-50,Q3
+671,Zone 3,72,75,Unmarried,48,14,High school degree,Yes,Female,No,No,No,E-service,0,28405.643232337366,28370.629423162314,0.0012336112259357934,51+,Q1 (low)
+672,Zone 3,58,61,Unmarried,42,101,College degree,No,Female,No,Yes,No,E-service,0,28325.81894520947,27955.023126092743,0.015690293389747367,51+,Q4 (high)
+673,Zone 1,70,44,Married,24,87,High school degree,No,Male,Yes,No,Yes,Plus service,0,28025.380039092197,27342.638409469746,0.037466521365109196,41-50,Q4 (high)
+674,Zone 3,9,25,Unmarried,3,27,Did not complete high school,No,Female,No,No,No,Basic service,1,20206.613537945555,0.0,,<=30,Q1 (low)
+675,Zone 1,49,25,Unmarried,1,27,Post-undergraduate degree,No,Female,Yes,Yes,No,E-service,0,17729.75514467276,22550.409419783933,0.21493227501150458,<=30,Q1 (low)
+676,Zone 3,52,54,Unmarried,7,59,Some college,No,Male,No,No,No,Plus service,0,27716.02224881074,26932.75000230554,0.05210183126853318,51+,Q3
+677,Zone 1,10,42,Married,10,294,College degree,No,Female,Yes,Yes,Yes,Total service,1,25612.11149004099,0.0,,41-50,Q4 (high)
+678,Zone 1,14,52,Married,2,44,Some college,No,Male,Yes,No,No,Plus service,0,27290.772394100415,26491.009715952787,0.06716369160214986,51+,Q2
+679,Zone 1,19,27,Married,3,35,High school degree,No,Male,Yes,No,Yes,Total service,0,25572.559459787873,24751.55414294163,0.13188785412582527,<=30,Q2
+680,Zone 3,12,36,Married,4,205,College degree,No,Female,Yes,Yes,No,E-service,1,23709.239355088226,0.0,,31-40,Q4 (high)
+681,Zone 1,65,59,Unmarried,27,732,Some college,No,Female,Yes,No,Yes,E-service,0,28241.5551373083,27717.681701302172,0.024100580053032394,51+,Q4 (high)
+682,Zone 1,67,40,Married,14,59,Some college,No,Male,No,No,Yes,Plus service,0,27941.029669551637,27227.58461142667,0.041573213829852906,31-40,Q3
+683,Zone 2,29,24,Married,3,23,Did not complete high school,No,Male,No,No,Yes,Plus service,0,26089.911389614397,25335.62079215001,0.11030562877811056,<=30,Q1 (low)
+684,Zone 3,55,46,Unmarried,8,87,High school degree,No,Female,No,Yes,Yes,Basic service,0,21132.009085021502,23809.91917718842,0.1671457702090834,41-50,Q4 (high)
+685,Zone 3,71,67,Married,25,110,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28385.774662396663,28188.290138057506,0.007552292664329552,51+,Q4 (high)
+686,Zone 3,5,44,Married,2,83,Some college,No,Female,Yes,Yes,Yes,Plus service,1,23736.27656231529,0.0,,41-50,Q3
+687,Zone 3,60,58,Unmarried,0,63,College degree,No,Female,No,No,No,E-service,0,27771.953010590085,27014.86654240581,0.049182882989536436,51+,Q3
+688,Zone 2,10,40,Unmarried,6,22,Some college,No,Female,No,Yes,No,Basic service,1,19147.94967544215,0.0,,31-40,Q1 (low)
+689,Zone 3,52,64,Unmarried,44,43,Some college,No,Male,Yes,Yes,Yes,Total service,0,28260.25801254901,27782.970040335276,0.02172954968654428,51+,Q2
+690,Zone 2,61,43,Married,22,35,High school degree,No,Male,No,Yes,No,E-service,0,27768.227176742526,27013.334535086804,0.04924167592271489,41-50,Q2
+691,Zone 1,61,29,Married,5,48,High school degree,No,Male,No,No,No,E-service,0,27200.930881862096,26503.36388539539,0.06765669093566962,<=30,Q3
+692,Zone 2,67,47,Married,19,69,Some college,No,Male,No,No,Yes,Plus service,0,28214.01681089843,27656.698214935535,0.026270704223892993,41-50,Q3
+693,Zone 3,41,42,Married,12,26,College degree,No,Male,No,Yes,Yes,E-service,0,27085.6663946109,26269.78465837411,0.07606528326260442,41-50,Q1 (low)
+694,Zone 1,30,28,Unmarried,1,20,Did not complete high school,No,Female,No,No,No,Basic service,1,20366.5073116631,0.0,,<=30,Q1 (low)
+695,Zone 1,24,46,Unmarried,12,43,High school degree,No,Male,Yes,No,Yes,Total service,0,27205.270900457013,26315.538578865217,0.07410611206863849,41-50,Q2
+696,Zone 1,72,75,Unmarried,37,33,Did not complete high school,Yes,Female,No,No,No,E-service,0,28402.067625568117,28318.531414514426,0.003028153731111982,51+,Q2
+697,Zone 2,17,35,Unmarried,7,66,High school degree,No,Male,Yes,Yes,Yes,Total service,1,21742.452504358454,0.0,,31-40,Q3
+698,Zone 2,65,72,Unmarried,46,12,High school degree,Yes,Male,No,No,Yes,Plus service,0,28402.93680653862,28334.823487346555,0.002458969517692644,51+,Q1 (low)
+699,Zone 1,15,30,Married,8,90,High school degree,No,Male,No,Yes,Yes,Total service,0,25388.988432568774,24525.73893417878,0.1402207286441648,<=30,Q4 (high)
+700,Zone 1,34,33,Unmarried,8,35,Some college,No,Female,No,No,No,E-service,1,26861.182407665437,0.0,,31-40,Q2
+701,Zone 1,26,43,Unmarried,23,51,Post-undergraduate degree,No,Female,No,Yes,No,E-service,1,27198.281257625877,0.0,,41-50,Q3
+702,Zone 2,36,45,Unmarried,22,117,Some college,No,Female,No,No,No,E-service,0,28128.68015926664,27547.268589163108,0.029941292989518753,41-50,Q4 (high)
+703,Zone 1,60,48,Unmarried,29,100,High school degree,No,Female,No,No,Yes,Plus service,0,28220.69424693123,27677.426563212306,0.025508203827436904,41-50,Q4 (high)
+704,Zone 1,16,54,Unmarried,20,147,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28150.259905266732,27759.50937355146,0.021909729731098393,51+,Q4 (high)
+705,Zone 2,1,33,Unmarried,5,53,College degree,No,Female,No,No,No,Basic service,1,22489.43563185321,0.0,,31-40,Q3
+706,Zone 3,56,30,Married,9,57,Post-undergraduate degree,No,Male,Yes,Yes,No,E-service,0,23676.34264049541,24686.3559324777,0.13438970213388857,<=30,Q3
+707,Zone 2,6,50,Unmarried,5,37,High school degree,No,Male,No,No,No,E-service,0,27681.592255433618,27277.37837993777,0.0377438489632943,41-50,Q2
+708,Zone 2,48,34,Unmarried,7,42,Some college,No,Female,No,No,No,E-service,0,26848.082179452504,26136.44979151493,0.08097043776716717,31-40,Q2
+709,Zone 2,34,36,Married,17,50,Did not complete high school,No,Male,No,No,Yes,Plus service,0,27925.40090302384,27207.50500015675,0.042042445794290284,31-40,Q3
+710,Zone 2,54,42,Married,0,55,College degree,No,Male,Yes,Yes,Yes,Total service,1,23885.184421945425,0.0,,41-50,Q3
+711,Zone 3,38,31,Married,2,42,High school degree,No,Female,Yes,No,Yes,Total service,0,25914.302970083565,25364.239179850745,0.10931158721686085,31-40,Q2
+712,Zone 2,25,55,Unmarried,15,37,Did not complete high school,No,Female,No,No,No,Basic service,1,27036.050120156127,0.0,,51+,Q2
+713,Zone 1,47,69,Married,17,228,Some college,No,Female,Yes,Yes,Yes,Total service,1,28004.983854756014,0.0,,51+,Q4 (high)
+714,Zone 1,72,62,Married,35,163,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,0,28256.694116899394,27745.98586699484,0.02311983624857361,51+,Q4 (high)
+715,Zone 2,6,35,Married,6,28,College degree,No,Female,No,Yes,Yes,Total service,0,25727.028526802176,24919.59721876367,0.12433779144786705,31-40,Q1 (low)
+716,Zone 1,30,51,Married,9,118,Post-undergraduate degree,No,Female,No,No,No,Basic service,0,27119.373436349826,26236.966845010127,0.07712661884466077,51+,Q4 (high)
+717,Zone 1,65,70,Married,9,115,High school degree,Yes,Female,Yes,No,Yes,Total service,0,28263.23621409742,27768.311016674437,0.02230723266668111,51+,Q4 (high)
+718,Zone 1,22,44,Married,19,37,College degree,No,Male,Yes,No,Yes,Plus service,0,27850.91559344066,27162.224342119243,0.04336169778031396,41-50,Q2
+719,Zone 1,60,53,Unmarried,32,93,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28309.310867919918,27899.56943102726,0.01765128405206362,51+,Q4 (high)
+720,Zone 2,19,32,Unmarried,12,71,College degree,No,Female,Yes,Yes,Yes,Total service,1,22335.263598207974,0.0,,31-40,Q3
+721,Zone 3,18,25,Unmarried,4,26,High school degree,No,Female,No,No,No,Basic service,0,20481.494991863172,21400.491745078823,0.26024274561461047,<=30,Q1 (low)
+722,Zone 1,9,37,Married,10,14,College degree,No,Female,No,No,No,Basic service,1,25957.03422220072,0.0,,31-40,Q1 (low)
+723,Zone 1,1,34,Married,6,18,Did not complete high school,No,Female,No,Yes,No,Basic service,1,20632.864218795614,0.0,,31-40,Q1 (low)
+724,Zone 3,10,28,Married,2,36,College degree,No,Female,Yes,Yes,Yes,Total service,0,21597.606201037903,21342.992725898723,0.26268404231297504,<=30,Q2
+725,Zone 3,45,34,Married,14,43,College degree,No,Male,No,Yes,No,E-service,1,26632.625277425337,0.0,,31-40,Q2
+726,Zone 1,25,28,Married,6,41,College degree,No,Female,Yes,No,Yes,Plus service,1,25484.46120564744,0.0,,<=30,Q2
+727,Zone 3,66,39,Unmarried,1,66,High school degree,No,Female,No,No,No,E-service,0,26682.086765625678,26198.622952516,0.07873160604003171,31-40,Q3
+728,Zone 1,27,67,Unmarried,1,33,College degree,Yes,Female,Yes,No,Yes,Plus service,1,27391.713603135493,0.0,,51+,Q2
+729,Zone 1,19,41,Unmarried,5,53,College degree,No,Male,No,No,No,Basic service,0,23981.74060513125,23569.21295225642,0.17659846036861737,41-50,Q3
+730,Zone 2,17,41,Married,9,28,College degree,No,Male,No,No,No,Basic service,0,26263.77972194463,25342.12915334621,0.10972858780201478,41-50,Q1 (low)
+731,Zone 2,16,36,Unmarried,13,58,College degree,No,Male,No,No,Yes,Basic service,0,24675.73163097839,23962.25980533478,0.16158927206112328,31-40,Q3
+732,Zone 1,8,42,Married,2,129,College degree,No,Female,No,Yes,No,Basic service,0,21393.442618307832,21011.10549263479,0.27576226651685865,41-50,Q4 (high)
+733,Zone 1,3,25,Unmarried,0,65,College degree,No,Female,Yes,Yes,No,Total service,1,17335.39881897806,0.0,,<=30,Q3
+734,Zone 3,59,57,Unmarried,26,311,Some college,No,Female,No,No,No,Basic service,0,27823.95361820425,27071.659449472958,0.047137571419958335,51+,Q4 (high)
+735,Zone 2,45,37,Unmarried,2,57,Some college,No,Female,No,No,No,E-service,0,26607.84569225309,25931.53852503643,0.08845395931759403,31-40,Q3
+736,Zone 1,66,62,Unmarried,31,47,High school degree,No,Female,No,No,No,E-service,0,28374.875468963015,28134.9793621619,0.009403719707991476,51+,Q2
+737,Zone 3,28,50,Married,7,25,Did not complete high school,No,Male,No,No,Yes,Basic service,0,26871.430115457846,25985.686699873637,0.08629549661002578,41-50,Q1 (low)
+738,Zone 1,15,38,Married,11,46,Post-undergraduate degree,No,Male,No,No,No,Basic service,1,26193.605185749748,0.0,,31-40,Q2
+739,Zone 3,39,34,Married,10,51,Some college,No,Female,Yes,No,Yes,Total service,0,27055.01438120847,26228.770317596813,0.07754528368891911,31-40,Q3
+740,Zone 3,38,33,Unmarried,4,19,High school degree,No,Female,No,No,No,Plus service,0,25866.285554647173,25333.268169440064,0.11045718587705922,31-40,Q1 (low)
+741,Zone 3,34,29,Unmarried,5,26,Some college,No,Female,No,Yes,No,E-service,0,22696.17760179758,23542.589725738788,0.17752264402707396,<=30,Q1 (low)
+742,Zone 3,60,57,Married,18,72,Post-undergraduate degree,Yes,Male,Yes,Yes,Yes,Total service,0,27614.191529659525,26851.41480002164,0.05506890249344043,51+,Q3
+743,Zone 3,72,65,Married,33,71,Did not complete high school,Yes,Female,No,No,Yes,Plus service,0,28396.230755476172,28261.494090099473,0.005004987451178056,51+,Q3
+744,Zone 1,42,42,Married,9,41,High school degree,No,Male,Yes,No,Yes,Plus service,0,27170.567315760538,26351.556674408646,0.07309246453673668,41-50,Q2
+745,Zone 3,32,37,Unmarried,9,44,High school degree,No,Male,No,No,No,Basic service,0,24091.74319448098,24148.468963829553,0.15467031458783653,31-40,Q2
+746,Zone 3,48,50,Married,4,208,College degree,No,Female,Yes,Yes,No,Total service,1,25737.692158286693,0.0,,41-50,Q4 (high)
+747,Zone 3,63,37,Married,1,45,College degree,No,Female,Yes,Yes,No,E-service,0,23256.80327556157,24713.982345910263,0.13331295146707622,31-40,Q2
+748,Zone 3,45,27,Married,3,39,Some college,No,Male,No,No,Yes,E-service,0,26887.671332019687,26138.921380438816,0.08086732186381551,<=30,Q2
+749,Zone 2,68,42,Unmarried,16,89,College degree,No,Male,No,Yes,No,E-service,0,26464.494688642564,26096.01024557438,0.08246781175700901,41-50,Q4 (high)
+750,Zone 1,6,29,Married,4,19,High school degree,No,Female,No,No,No,Basic service,0,23806.654406939368,22982.830274525044,0.19853222183852848,<=30,Q1 (low)
+751,Zone 1,68,57,Married,33,15,High school degree,No,Female,Yes,Yes,Yes,Total service,1,28150.856878531933,0.0,,51+,Q1 (low)
+752,Zone 3,72,68,Married,26,59,High school degree,Yes,Female,Yes,Yes,Yes,Total service,0,28198.113055056307,27622.585817937877,0.027497559337950506,51+,Q3
+753,Zone 3,53,38,Married,15,20,Some college,No,Female,No,Yes,Yes,E-service,0,27049.00293029691,26330.167507059683,0.07392685214722283,31-40,Q1 (low)
+754,Zone 3,20,51,Married,11,27,College degree,No,Male,No,No,Yes,Plus service,0,28125.45728293256,27658.193001001135,0.025641777061253923,51+,Q1 (low)
+755,Zone 2,70,35,Married,4,48,High school degree,No,Male,No,No,No,E-service,0,27487.923125678433,26781.093154494218,0.05762968333360763,31-40,Q3
+756,Zone 3,32,47,Unmarried,25,135,High school degree,No,Female,No,Yes,No,Basic service,0,24990.796357212817,24658.107229634694,0.13555524307899225,41-50,Q4 (high)
+757,Zone 2,61,52,Married,23,19,Did not complete high school,No,Male,No,No,Yes,Plus service,1,28314.433764181573,0.0,,51+,Q1 (low)
+758,Zone 1,24,25,Married,3,28,College degree,No,Male,No,Yes,No,E-service,0,23783.667540496284,23660.43172700421,0.17314494467831432,<=30,Q1 (low)
+759,Zone 2,56,61,Married,14,12,Did not complete high school,Yes,Female,No,No,No,Basic service,0,27899.310373574015,27159.190198102555,0.04398149739167556,51+,Q1 (low)
+760,Zone 3,54,59,Unmarried,28,28,High school degree,No,Male,No,Yes,No,E-service,0,28090.835738816502,27438.709780642326,0.033970480341893206,51+,Q1 (low)
+761,Zone 3,43,38,Married,7,18,Some college,No,Female,Yes,Yes,No,Total service,0,24563.996416201036,24723.339703301375,0.13309505574390168,31-40,Q1 (low)
+762,Zone 1,19,35,Unmarried,7,58,Some college,No,Female,Yes,Yes,Yes,Total service,1,21742.452504358454,0.0,,31-40,Q3
+763,Zone 3,5,43,Unmarried,16,72,Some college,No,Female,No,No,Yes,Plus service,0,27693.31281072261,27344.86938518455,0.035130423683987666,41-50,Q3
+764,Zone 1,24,61,Married,6,112,College degree,No,Female,No,Yes,No,Basic service,1,25539.06276422568,0.0,,51+,Q4 (high)
+765,Zone 3,62,35,Married,2,28,High school degree,No,Female,No,No,No,E-service,0,27357.755082324155,26632.752991053585,0.06297279306079662,31-40,Q1 (low)
+766,Zone 2,14,40,Unmarried,13,398,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,1,24050.64908319817,0.0,,31-40,Q4 (high)
+767,Zone 3,60,48,Married,22,106,Some college,No,Female,Yes,No,Yes,Total service,0,28168.904152155505,27572.989597781943,0.029217876748006355,41-50,Q4 (high)
+768,Zone 2,30,74,Married,12,10,Did not complete high school,Yes,Female,No,No,Yes,Plus service,0,28363.63412387429,28180.361923513377,0.007650129490912039,51+,Q1 (low)
+769,Zone 1,40,42,Married,16,108,Some college,No,Male,No,Yes,No,E-service,1,27384.34438858072,0.0,,41-50,Q4 (high)
+770,Zone 2,42,50,Married,17,85,High school degree,No,Female,No,No,No,Basic service,0,27601.573714417795,26781.11761060665,0.057502062275491705,41-50,Q4 (high)
+771,Zone 1,20,34,Unmarried,14,51,Some college,No,Female,No,Yes,No,E-service,1,25278.42462033972,0.0,,31-40,Q3
+772,Zone 1,4,22,Married,1,22,High school degree,No,Female,No,No,Yes,Plus service,0,25582.693181061855,24895.73323555184,0.12472762486897837,<=30,Q1 (low)
+773,Zone 2,44,49,Married,2,66,High school degree,No,Female,Yes,No,Yes,Total service,0,27419.532866727695,26596.02134937406,0.06422241742983181,41-50,Q3
+774,Zone 3,49,63,Unmarried,18,10,High school degree,Yes,Male,No,No,Yes,Plus service,0,28248.783050743707,27762.02813601774,0.022451535862301197,51+,Q1 (low)
+775,Zone 3,5,36,Married,2,34,Did not complete high school,No,Female,No,No,Yes,Plus service,1,27062.465090217433,0.0,,31-40,Q2
+776,Zone 3,70,50,Married,29,67,Did not complete high school,No,Male,No,No,No,E-service,0,28368.17599100002,28096.332725500164,0.010765742345282603,41-50,Q3
+777,Zone 1,30,57,Married,16,19,Did not complete high school,No,Male,No,No,No,Basic service,1,27842.56514764399,0.0,,51+,Q1 (low)
+778,Zone 2,28,48,Unmarried,20,128,College degree,No,Female,Yes,Yes,Yes,Total service,1,26237.807353515895,0.0,,41-50,Q4 (high)
+779,Zone 1,5,28,Married,3,39,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,0,21848.93566581356,21178.493237844446,0.26919386472234685,<=30,Q2
+780,Zone 2,27,35,Unmarried,12,56,Did not complete high school,No,Female,Yes,No,Yes,Total service,0,26291.443104375776,25466.501632265124,0.10542543890377387,31-40,Q3
+781,Zone 2,17,39,Unmarried,12,45,College degree,No,Female,No,No,No,Basic service,1,24948.638462510637,0.0,,31-40,Q2
+782,Zone 1,4,37,Married,8,25,Did not complete high school,No,Female,No,No,No,Basic service,0,25682.630793857305,25005.93681025052,0.1205573580822169,31-40,Q1 (low)
+783,Zone 1,30,23,Married,0,24,High school degree,No,Female,No,Yes,No,Plus service,0,21615.161351803195,22850.24181300805,0.2039316090603861,<=30,Q1 (low)
+784,Zone 3,71,40,Married,19,53,College degree,No,Female,No,Yes,Yes,Total service,0,27448.947374855496,26754.23978207433,0.058600070505465895,31-40,Q3
+785,Zone 3,67,77,Unmarried,55,49,Did not complete high school,Yes,Female,No,No,No,Basic service,0,28399.00353755147,28291.550136297472,0.003955706594038766,51+,Q3
+786,Zone 3,24,48,Married,3,38,Did not complete high school,No,Female,No,No,No,Basic service,0,26266.134521880518,25407.662824813535,0.10754492680548133,41-50,Q2
+787,Zone 1,24,54,Married,7,84,Some college,No,Female,No,Yes,No,Basic service,1,24728.070616158977,0.0,,51+,Q4 (high)
+788,Zone 2,59,54,Unmarried,32,126,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28316.747693889047,27924.108704706985,0.016782581627364346,51+,Q4 (high)
+789,Zone 3,59,32,Unmarried,9,73,College degree,No,Male,No,No,No,E-service,1,26874.197007331346,0.0,,31-40,Q3
+790,Zone 3,44,37,Married,1,41,College degree,No,Female,Yes,Yes,No,E-service,0,23256.80327556157,24172.823579608073,0.1536592499587902,31-40,Q2
+791,Zone 1,19,31,Married,0,22,College degree,No,Male,No,No,No,E-service,1,26927.715831734495,0.0,,31-40,Q1 (low)
+792,Zone 2,58,46,Married,23,23,Did not complete high school,No,Female,No,Yes,No,Basic service,0,26100.523703816416,25782.349004390948,0.09393486858479994,41-50,Q1 (low)
+793,Zone 1,41,53,Married,22,94,High school degree,No,Male,No,No,No,E-service,0,28347.048607435954,28075.260390791536,0.011385362490048623,51+,Q4 (high)
+794,Zone 2,16,33,Unmarried,1,30,Some college,No,Male,Yes,No,Yes,Plus service,1,23470.248839656935,0.0,,31-40,Q2
+795,Zone 3,13,36,Unmarried,11,31,High school degree,No,Male,No,No,No,Basic service,1,24310.176608216483,0.0,,31-40,Q2
+796,Zone 1,60,53,Unmarried,22,171,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28173.25669047392,27581.274175668506,0.028923265186035496,51+,Q4 (high)
+797,Zone 2,72,49,Married,23,102,Did not complete high school,No,Female,No,No,No,E-service,0,28331.366002038714,27950.41638555557,0.015897552064133125,41-50,Q4 (high)
+798,Zone 2,33,39,Unmarried,17,27,College degree,No,Female,Yes,Yes,No,Total service,0,24638.34769251216,24481.34976274195,0.1421698015899997,31-40,Q1 (low)
+799,Zone 2,72,45,Married,25,98,College degree,No,Female,Yes,No,Yes,Total service,0,28177.044635328017,27583.006964801763,0.02890424616782017,41-50,Q4 (high)
+800,Zone 1,66,54,Married,8,591,College degree,No,Female,Yes,No,Yes,Total service,0,27929.358462354037,27211.393788909452,0.04214999681443832,51+,Q4 (high)
+801,Zone 3,53,37,Married,7,25,Did not complete high school,No,Female,No,No,Yes,Plus service,0,27486.200018714644,26699.962031162384,0.0605112999521078,31-40,Q1 (low)
+802,Zone 2,22,28,Married,0,36,College degree,No,Male,No,Yes,Yes,Total service,0,23637.08797464479,23481.547612119342,0.17994864104933994,<=30,Q2
+803,Zone 2,14,26,Married,1,25,High school degree,No,Female,No,No,Yes,Plus service,0,26054.229551601675,25129.14452633033,0.11749279309780924,<=30,Q1 (low)
+804,Zone 1,52,49,Unmarried,18,69,High school degree,No,Female,No,No,Yes,Plus service,0,27984.535633107193,27273.48659521826,0.039863068231521526,41-50,Q3
+805,Zone 3,33,30,Married,5,22,Did not complete high school,No,Male,No,No,Yes,Plus service,0,26872.15717922947,26022.125793684492,0.08504092484789538,<=30,Q1 (low)
+806,Zone 3,72,66,Unmarried,26,67,High school degree,Yes,Female,No,No,Yes,Plus service,0,28346.96680347458,28005.414710952533,0.013961894777033579,51+,Q3
+807,Zone 1,40,40,Married,3,73,College degree,No,Female,Yes,No,Yes,Plus service,1,26440.237423532915,0.0,,31-40,Q3
+808,Zone 2,29,26,Unmarried,1,22,College degree,No,Female,Yes,Yes,Yes,Total service,1,17901.39613079225,0.0,,<=30,Q1 (low)
+809,Zone 3,63,67,Unmarried,22,9,High school degree,Yes,Male,No,No,Yes,Plus service,0,28326.122412262182,27946.608953484705,0.016005073620795063,51+,Q1 (low)
+810,Zone 2,56,54,Unmarried,25,147,Some college,No,Female,No,Yes,No,E-service,0,27854.85074897561,27103.260127021345,0.045989024760717645,51+,Q4 (high)
+811,Zone 3,60,50,Married,26,239,High school degree,No,Female,Yes,No,Yes,Total service,0,28260.701299574877,27768.987678130725,0.022263893460418682,41-50,Q4 (high)
+812,Zone 3,28,22,Married,3,23,Some college,No,Male,No,No,No,Basic service,0,22248.081969215775,23032.71210447085,0.19700006508363133,<=30,Q1 (low)
+813,Zone 2,39,39,Unmarried,19,29,College degree,No,Male,No,Yes,No,E-service,0,26510.735999545275,25790.78288951996,0.09359038045101964,31-40,Q1 (low)
+814,Zone 3,65,39,Married,18,32,High school degree,No,Male,No,No,Yes,Plus service,0,28040.596185327486,27360.123511452017,0.03682592883741642,31-40,Q2
+815,Zone 3,29,31,Unmarried,7,30,Some college,No,Female,No,No,Yes,Plus service,0,26035.47480787009,25294.26834002382,0.1118395323108684,31-40,Q2
+816,Zone 3,28,36,Unmarried,8,57,High school degree,No,Female,No,No,Yes,Plus service,0,26648.587157013117,25781.93736640452,0.09379104478212463,31-40,Q3
+817,Zone 1,2,18,Unmarried,0,20,High school degree,No,Male,No,No,Yes,Plus service,1,22792.817591982897,0.0,,<=30,Q1 (low)
+818,Zone 3,67,52,Unmarried,13,248,High school degree,No,Female,No,No,Yes,Plus service,0,27900.124249593722,27177.357094717947,0.04337272960528016,51+,Q4 (high)
+819,Zone 3,5,35,Married,9,59,Some college,No,Female,No,Yes,No,Total service,0,26125.919430826478,25422.216457121933,0.10519291571074363,31-40,Q3
+820,Zone 3,48,35,Unmarried,10,24,High school degree,No,Male,No,No,Yes,Plus service,0,26763.011641241483,26074.26358205787,0.0832419831914386,31-40,Q1 (low)
+821,Zone 2,10,26,Married,4,25,Did not complete high school,No,Female,No,No,No,Basic service,0,23264.909536000443,22616.53964067997,0.21301000160647887,<=30,Q1 (low)
+822,Zone 2,17,28,Unmarried,3,37,Some college,No,Female,No,No,Yes,Plus service,1,25072.902071090684,0.0,,<=30,Q2
+823,Zone 1,21,24,Married,0,30,College degree,No,Female,Yes,Yes,Yes,Total service,0,20149.932811606617,21505.320152028235,0.25605274948044676,<=30,Q2
+824,Zone 2,25,51,Unmarried,9,66,College degree,No,Male,Yes,Yes,Yes,Total service,0,25036.95486271989,24493.806138851476,0.14167953833090707,51+,Q3
+825,Zone 3,44,31,Unmarried,8,16,Did not complete high school,No,Male,No,No,No,Basic service,1,22786.520989424334,0.0,,31-40,Q1 (low)
+826,Zone 2,59,49,Unmarried,28,429,College degree,No,Female,No,No,Yes,Total service,1,28279.06218001152,0.0,,41-50,Q4 (high)
+827,Zone 2,11,26,Unmarried,7,20,High school degree,No,Male,No,No,No,Basic service,0,21501.988250699756,21364.668045069808,0.26182259840628497,<=30,Q1 (low)
+828,Zone 2,50,68,Married,32,262,Some college,No,Male,No,Yes,Yes,Plus service,0,28337.951660775503,28015.068463995794,0.013544624648894277,51+,Q4 (high)
+829,Zone 3,23,25,Married,2,28,Some college,No,Female,No,No,No,E-service,0,26621.040025093615,25717.341917789814,0.09605447635655917,<=30,Q1 (low)
+830,Zone 1,17,19,Unmarried,0,18,High school degree,No,Female,No,Yes,No,E-service,1,19117.644833814797,0.0,,<=30,Q1 (low)
+831,Zone 1,15,62,Married,3,144,Some college,No,Male,Yes,No,Yes,Plus service,0,27829.391902487358,27222.45089154538,0.04083697949046283,51+,Q4 (high)
+832,Zone 2,68,57,Married,38,33,Did not complete high school,No,Female,No,No,No,E-service,0,28399.183044078716,28292.160354748477,0.003935922594276331,51+,Q2
+833,Zone 1,69,42,Married,23,19,Some college,No,Female,No,Yes,No,Basic service,0,25635.55314403476,25709.130554962183,0.09659866376492032,41-50,Q1 (low)
+834,Zone 1,30,24,Married,3,30,Did not complete high school,No,Female,No,No,No,Basic service,1,22654.386593164556,0.0,,<=30,Q2
+835,Zone 3,22,30,Unmarried,8,41,High school degree,No,Male,Yes,No,No,Plus service,0,24352.18355592672,23937.380674248834,0.16263956559371828,<=30,Q2
+836,Zone 2,10,20,Married,1,20,High school degree,No,Female,No,No,No,Basic service,1,21318.32180642109,0.0,,<=30,Q1 (low)
+837,Zone 1,72,59,Married,12,65,Some college,No,Female,No,No,No,E-service,0,28312.430444596866,27891.02787933972,0.01799144461307267,51+,Q3
+838,Zone 2,34,24,Married,5,17,College degree,No,Female,No,No,No,Plus service,0,26333.19826860346,25593.74009370088,0.10081017611029519,<=30,Q1 (low)
+839,Zone 2,43,49,Married,18,66,Did not complete high school,No,Male,No,No,No,Plus service,0,28225.491678957605,27724.455128285448,0.023734659005601122,41-50,Q3
+840,Zone 3,31,37,Married,15,18,College degree,No,Male,Yes,Yes,Yes,Total service,0,25712.409303732253,25098.043225043963,0.11914739582715927,31-40,Q1 (low)
+841,Zone 2,6,27,Married,5,26,College degree,No,Male,No,No,No,Basic service,1,23659.190043066472,0.0,,<=30,Q1 (low)
+842,Zone 2,48,42,Unmarried,21,46,College degree,No,Male,No,No,Yes,Plus service,0,27877.138825184156,27123.183150992376,0.045225334211887125,41-50,Q2
+843,Zone 2,50,25,Unmarried,6,19,Did not complete high school,No,Male,No,No,No,Basic service,0,21018.589971786692,23585.875512135528,0.17564687454631356,<=30,Q1 (low)
+844,Zone 3,20,41,Married,19,58,High school degree,No,Female,No,No,No,E-service,0,28207.1693468521,27826.52732564029,0.019733889303269136,41-50,Q3
+845,Zone 3,61,73,Unmarried,10,25,Did not complete high school,Yes,Male,No,No,No,Basic service,0,27722.443417915565,26964.24373061886,0.05100768377874698,51+,Q1 (low)
+846,Zone 2,6,21,Unmarried,0,15,High school degree,No,Female,No,No,No,Basic service,0,18349.180681223457,18446.28977211441,0.3781094458505946,<=30,Q1 (low)
+847,Zone 2,1,22,Unmarried,2,35,High school degree,No,Male,No,Yes,No,Basic service,1,13155.21663633481,0.0,,<=30,Q2
+848,Zone 1,21,43,Unmarried,13,41,High school degree,No,Female,Yes,Yes,Yes,Total service,1,24537.565287743895,0.0,,41-50,Q2
+849,Zone 3,7,32,Unmarried,1,71,College degree,No,Male,No,Yes,Yes,Total service,0,22293.038715132607,21661.979057325978,0.2501508975336171,31-40,Q3
+850,Zone 3,65,56,Married,19,608,Some college,No,Female,Yes,No,Yes,Total service,0,28235.342738125957,27703.82952032635,0.024591641963614852,51+,Q4 (high)
+851,Zone 1,64,37,Unmarried,10,44,College degree,No,Female,Yes,No,Yes,E-service,0,26293.011754619733,25960.167741448928,0.08742575166442701,31-40,Q2
+852,Zone 3,4,30,Unmarried,0,41,High school degree,No,Male,No,No,Yes,Plus service,1,24858.191246957864,0.0,,<=30,Q2
+853,Zone 1,67,45,Married,22,83,Some college,No,Female,No,No,Yes,E-service,0,28293.122930934456,27842.44005515055,0.019692474351429623,41-50,Q3
+854,Zone 2,22,35,Unmarried,12,28,High school degree,No,Male,No,Yes,No,E-service,1,25095.732076967175,0.0,,31-40,Q1 (low)
+855,Zone 3,51,37,Married,17,101,High school degree,No,Female,No,No,Yes,Plus service,0,27955.554908310325,27231.72503880972,0.04135243978247227,31-40,Q4 (high)
+856,Zone 1,50,28,Unmarried,6,28,Did not complete high school,No,Female,No,No,Yes,Plus service,0,25540.65894787205,25363.16603166372,0.10935570061529054,<=30,Q1 (low)
+857,Zone 1,31,47,Married,18,35,High school degree,No,Male,No,No,No,Basic service,0,27510.17688262753,26661.721342863097,0.061675886447089545,41-50,Q2
+858,Zone 3,4,28,Unmarried,0,39,High school degree,No,Female,No,No,Yes,Plus service,1,24555.290471007324,0.0,,<=30,Q2
+859,Zone 3,60,56,Unmarried,19,51,College degree,No,Male,Yes,Yes,Yes,Total service,0,26864.34958993873,26257.407666876432,0.07658868634472149,51+,Q3
+860,Zone 3,7,31,Married,12,31,High school degree,No,Female,No,No,No,Basic service,1,25513.77581544091,0.0,,31-40,Q2
+861,Zone 3,20,40,Unmarried,2,209,College degree,No,Female,No,No,No,E-service,0,26863.018522438044,25948.032727633,0.08743781245977178,31-40,Q4 (high)
+862,Zone 2,19,23,Married,4,37,Some college,No,Female,No,No,No,Plus service,1,26107.6022167031,0.0,,<=30,Q2
+863,Zone 3,58,37,Married,5,64,College degree,No,Female,Yes,Yes,Yes,Total service,1,24024.31372130241,0.0,,31-40,Q3
+864,Zone 3,65,64,Unmarried,20,88,Some college,No,Female,Yes,Yes,Yes,Total service,1,27472.282467585857,0.0,,51+,Q4 (high)
+865,Zone 3,72,61,Married,34,61,Did not complete high school,No,Male,No,No,No,E-service,0,28398.67421681343,28283.170607409455,0.004252570334727923,51+,Q3
+866,Zone 3,8,42,Unmarried,3,66,Some college,No,Male,Yes,Yes,Yes,Total service,0,22239.22290307689,21678.640509455647,0.24951462994700224,41-50,Q3
+867,Zone 2,33,40,Married,14,19,Some college,No,Male,No,No,No,Basic service,0,26717.408411180186,25888.149844875257,0.0899588220823212,31-40,Q1 (low)
+868,Zone 3,18,34,Married,4,42,High school degree,No,Female,Yes,No,Yes,Total service,0,26473.076342517033,25549.445079183097,0.10207534149929376,31-40,Q2
+869,Zone 2,24,31,Married,6,41,High school degree,No,Male,No,No,Yes,Plus service,0,27037.218121609247,26134.3972767707,0.08073699180312877,31-40,Q2
+870,Zone 3,70,36,Unmarried,8,50,Did not complete high school,No,Female,No,No,No,E-service,0,27087.534256003906,26484.9266961377,0.06833682315167977,31-40,Q3
+871,Zone 1,7,38,Unmarried,4,70,College degree,No,Male,Yes,Yes,No,Total service,1,21636.582018151585,0.0,,31-40,Q3
+872,Zone 3,70,59,Unmarried,27,85,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28310.732413056267,27888.442398800944,0.018077215480154174,51+,Q4 (high)
+873,Zone 2,20,48,Married,21,45,Some college,No,Female,Yes,No,Yes,Plus service,1,28038.19388222612,0.0,,41-50,Q2
+874,Zone 3,54,32,Married,12,27,Did not complete high school,No,Male,No,No,No,E-service,0,27775.89099884723,27005.427248161574,0.04949573058636525,31-40,Q1 (low)
+875,Zone 3,36,48,Unmarried,28,29,Did not complete high school,No,Male,No,No,No,Basic service,0,27534.919857043365,26694.489160846653,0.06056937773299176,41-50,Q1 (low)
+876,Zone 3,71,53,Married,29,48,College degree,No,Female,No,No,Yes,Plus service,0,28358.849960220625,28053.798897753237,0.012259683482361283,51+,Q3
+877,Zone 1,17,41,Unmarried,4,32,High school degree,No,Male,No,No,Yes,Plus service,0,26679.250561570203,25758.056142765327,0.09429675443325802,41-50,Q2
+878,Zone 1,18,45,Married,17,43,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28144.022655152192,27719.479088643755,0.02340537032459533,41-50,Q2
+879,Zone 1,16,27,Unmarried,8,16,Post-undergraduate degree,No,Female,No,No,Yes,Total service,1,26284.788233839987,0.0,,<=30,Q1 (low)
+880,Zone 3,38,30,Married,6,22,High school degree,No,Female,No,Yes,No,E-service,0,25119.523992814487,24886.14151156227,0.1270488238950136,<=30,Q1 (low)
+881,Zone 1,52,45,Married,19,40,Some college,No,Female,Yes,Yes,Yes,Total service,0,26954.054492441486,26250.682701215395,0.07681753173655137,41-50,Q2
+882,Zone 1,46,48,Married,12,256,Some college,No,Male,Yes,Yes,Yes,Total service,0,26518.19648944201,25880.850993196036,0.09031489168311113,41-50,Q4 (high)
+883,Zone 2,31,46,Unmarried,23,144,College degree,No,Male,No,Yes,Yes,Plus service,0,27022.347007047934,26146.86943970282,0.08044055283281937,41-50,Q4 (high)
+884,Zone 2,23,31,Unmarried,10,45,College degree,No,Male,No,Yes,No,E-service,0,24124.18345121179,23828.376276929026,0.16677422075602755,31-40,Q2
+885,Zone 2,38,56,Married,34,34,High school degree,No,Female,No,Yes,Yes,Plus service,0,28259.421283798783,27825.34277534311,0.020122712921961994,51+,Q2
+886,Zone 2,50,54,Unmarried,15,248,Some college,No,Female,No,No,Yes,Plus service,0,28024.70991193467,27334.560899185006,0.03766491956870388,51+,Q4 (high)
+887,Zone 2,16,49,Unmarried,17,41,High school degree,No,Male,Yes,Yes,Yes,Total service,0,25968.041458691274,25056.891238589364,0.12032042912273389,41-50,Q2
+888,Zone 2,14,34,Married,4,27,College degree,No,Female,Yes,Yes,Yes,Total service,0,23284.311955750098,22839.737124982774,0.20448785693990823,31-40,Q1 (low)
+889,Zone 2,30,52,Unmarried,23,17,Some college,No,Female,No,Yes,No,E-service,1,27686.237500481817,0.0,,51+,Q1 (low)
+890,Zone 3,22,47,Married,0,44,College degree,No,Female,Yes,Yes,Yes,Total service,1,24696.085226147123,0.0,,41-50,Q2
+891,Zone 1,38,55,Married,12,135,High school degree,No,Male,Yes,Yes,Yes,Total service,0,27090.8191702284,26253.937118882663,0.07661713088179734,51+,Q4 (high)
+892,Zone 3,59,26,Married,3,41,College degree,No,Female,No,Yes,No,E-service,1,23956.56996581508,0.0,,<=30,Q2
+893,Zone 2,54,55,Unmarried,1,587,Some college,No,Male,Yes,No,Yes,Plus service,0,26490.599187099953,25957.183801360105,0.0875346793260613,51+,Q4 (high)
+894,Zone 3,9,40,Unmarried,13,38,College degree,No,Female,Yes,Yes,Yes,Total service,1,24050.64908319817,0.0,,31-40,Q2
+895,Zone 1,67,67,Married,38,49,High school degree,No,Female,No,Yes,No,E-service,0,28381.161800423546,28166.876424881288,0.008291663812941663,51+,Q3
+896,Zone 2,24,44,Unmarried,19,33,Some college,No,Female,No,No,No,Basic service,0,26507.801801725465,25620.320801102647,0.09966812536728697,41-50,Q2
+897,Zone 2,12,55,Married,13,36,Did not complete high school,No,Female,No,Yes,No,E-service,1,27826.17257760369,0.0,,51+,Q2
+898,Zone 1,26,47,Unmarried,13,54,Some college,No,Male,Yes,Yes,No,E-service,0,25176.09159906803,24615.86107289476,0.13710902569292271,41-50,Q3
+899,Zone 2,3,32,Unmarried,4,58,High school degree,No,Male,Yes,No,Yes,Total service,1,24745.8231955033,0.0,,31-40,Q3
+900,Zone 2,20,46,Unmarried,2,23,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,22811.456645820606,22875.96345205348,0.20310611181439664,41-50,Q1 (low)
+901,Zone 3,5,52,Married,0,97,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,25403.60052616126,0.0,,51+,Q4 (high)
+902,Zone 3,58,53,Unmarried,19,207,Some college,No,Female,Yes,Yes,Yes,Total service,1,26609.343090617152,0.0,,51+,Q4 (high)
+903,Zone 1,54,28,Married,2,21,Some college,No,Male,No,No,No,Basic service,0,23203.888264746212,24460.41783208558,0.14281527741556455,<=30,Q1 (low)
+904,Zone 2,52,39,Unmarried,6,119,Some college,No,Female,No,No,No,Basic service,0,23837.787736671948,24644.462483916763,0.1359763708135927,31-40,Q4 (high)
+905,Zone 2,38,30,Married,10,25,Did not complete high school,No,Female,No,No,No,Basic service,0,25066.113810448394,24856.295851888546,0.12815975879504948,<=30,Q1 (low)
+906,Zone 2,19,46,Unmarried,5,59,Some college,No,Male,No,No,No,Basic service,0,24780.945734010656,24134.616656421113,0.15513362698031619,41-50,Q3
+907,Zone 2,22,33,Married,2,24,Did not complete high school,No,Male,No,No,No,Basic service,0,24092.89706547671,23768.187520848307,0.16905325386498604,31-40,Q1 (low)
+908,Zone 1,49,35,Married,15,113,College degree,No,Male,No,No,No,E-service,0,27989.482209226222,27281.346524683733,0.039561668796838645,31-40,Q4 (high)
+909,Zone 3,5,39,Unmarried,0,22,Did not complete high school,No,Female,No,No,Yes,Plus service,0,26019.93034057438,25302.58194007213,0.1096766392564722,31-40,Q1 (low)
+910,Zone 2,18,69,Unmarried,28,11,Did not complete high school,Yes,Male,No,No,No,Basic service,0,28183.737573170518,27799.984185911762,0.0205868592488061,51+,Q1 (low)
+911,Zone 3,43,29,Unmarried,4,33,Did not complete high school,No,Female,No,No,Yes,Plus service,0,25368.707568244357,25136.08152630727,0.11776189467484888,<=30,Q2
+912,Zone 3,17,50,Unmarried,2,205,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,23564.101276405952,0.0,,41-50,Q4 (high)
+913,Zone 2,37,33,Unmarried,4,41,Some college,No,Female,No,No,No,E-service,1,26452.08566374577,0.0,,31-40,Q2
+914,Zone 2,8,39,Unmarried,0,39,Did not complete high school,No,Female,No,No,No,Basic service,0,22526.98012544368,21912.681282297195,0.24034964015649474,31-40,Q2
+915,Zone 2,51,46,Married,8,107,High school degree,No,Female,No,No,Yes,Plus service,0,27910.78886019713,27169.852985866895,0.04357075516035713,41-50,Q4 (high)
+916,Zone 1,71,55,Married,11,198,Did not complete high school,No,Female,Yes,No,Yes,Plus service,0,27907.67985510019,27193.97994272573,0.042788026339030116,51+,Q4 (high)
+917,Zone 1,56,53,Married,23,100,Post-undergraduate degree,No,Female,Yes,Yes,No,E-service,0,27710.246647141772,26936.838872748125,0.05197456471872941,51+,Q4 (high)
+918,Zone 3,70,68,Unmarried,21,1131,High school degree,No,Male,No,No,Yes,Plus service,0,28325.057005759507,27932.45242219317,0.016525208435816063,51+,Q4 (high)
+919,Zone 1,62,53,Unmarried,14,360,Some college,No,Female,No,No,Yes,Plus service,0,27966.14386091137,27253.635163919305,0.040623143495864045,51+,Q4 (high)
+920,Zone 1,50,52,Married,22,162,High school degree,No,Female,Yes,No,Yes,Total service,0,28228.737034534675,27712.575490178828,0.024208636698030972,51+,Q4 (high)
+921,Zone 3,1,31,Unmarried,3,29,Post-undergraduate degree,No,Female,No,Yes,No,Basic service,1,15886.320031685977,0.0,,31-40,Q1 (low)
+922,Zone 3,15,26,Unmarried,1,38,College degree,No,Male,Yes,Yes,Yes,Total service,1,17901.39613079225,0.0,,<=30,Q2
+923,Zone 3,72,55,Married,24,82,Some college,No,Female,No,No,No,E-service,0,28365.361415692336,28080.587801811176,0.011322120992655837,51+,Q3
+924,Zone 2,69,47,Married,10,159,High school degree,No,Male,No,No,Yes,Plus service,1,28007.39179445955,0.0,,41-50,Q4 (high)
+925,Zone 2,32,44,Unmarried,10,201,High school degree,No,Male,No,No,Yes,Plus service,0,27394.68393994589,26531.240769229615,0.06643322882473024,41-50,Q4 (high)
+926,Zone 1,19,25,Married,6,27,College degree,No,Female,Yes,No,Yes,Plus service,1,25079.85047118487,0.0,,<=30,Q1 (low)
+927,Zone 2,42,54,Unmarried,19,57,Some college,No,Female,Yes,Yes,No,Total service,0,26697.692559162384,25964.326297721636,0.08723910372896171,51+,Q3
+928,Zone 3,51,49,Unmarried,29,45,Did not complete high school,No,Male,No,No,No,Basic service,0,27639.245596511788,26846.206688676884,0.05521705577529956,41-50,Q2
+929,Zone 2,32,22,Married,2,17,High school degree,No,Female,Yes,No,Yes,Plus service,1,23880.06598958321,0.0,,<=30,Q1 (low)
+930,Zone 3,26,55,Married,13,61,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28227.955051266184,27818.382550405815,0.02018273811042859,51+,Q3
+931,Zone 2,39,44,Married,14,418,College degree,No,Male,Yes,No,Yes,Total service,0,27828.353097849504,27057.996577196678,0.047483021062620034,41-50,Q4 (high)
+932,Zone 2,72,53,Unmarried,12,152,High school degree,No,Female,No,Yes,Yes,Total service,0,26976.78583970048,26428.111629918505,0.07039702735746645,51+,Q4 (high)
+933,Zone 2,4,39,Unmarried,11,38,College degree,No,Male,Yes,Yes,Yes,Total service,1,23467.302904438373,0.0,,31-40,Q2
+934,Zone 2,54,50,Married,5,151,College degree,No,Male,No,No,Yes,Plus service,0,27926.81890920138,27193.44744637874,0.04274238086323412,41-50,Q4 (high)
+935,Zone 1,34,40,Married,21,23,College degree,No,Female,No,Yes,Yes,Total service,0,27569.73784058247,26732.79806045552,0.059152111446355016,31-40,Q1 (low)
+936,Zone 1,20,25,Married,4,33,College degree,No,Female,No,Yes,Yes,Basic service,0,17825.096510905976,20280.465751001484,0.3040500701061536,<=30,Q2
+937,Zone 3,14,49,Unmarried,4,26,Did not complete high school,No,Male,No,No,No,Basic service,0,25048.563163587787,24214.761704081353,0.1519273586868608,41-50,Q1 (low)
+938,Zone 1,61,59,Unmarried,26,89,Did not complete high school,Yes,Female,No,No,No,Plus service,0,28301.520165946553,27874.986445518683,0.018522207205302732,51+,Q4 (high)
+939,Zone 2,4,24,Unmarried,2,25,College degree,No,Male,Yes,Yes,No,Basic service,1,10422.272513096754,0.0,,<=30,Q1 (low)
+940,Zone 3,16,48,Unmarried,25,59,High school degree,No,Male,No,No,Yes,Plus service,1,28146.88545961312,0.0,,41-50,Q3
+941,Zone 1,13,41,Unmarried,9,55,High school degree,No,Female,No,No,No,Basic service,0,24728.59045162856,23921.69606328477,0.16300768348250816,41-50,Q3
+942,Zone 2,53,37,Married,18,25,Some college,No,Female,No,Yes,No,E-service,1,27220.1003010007,0.0,,31-40,Q1 (low)
+943,Zone 2,58,36,Married,13,39,High school degree,No,Female,Yes,Yes,Yes,Total service,1,25286.08593076104,0.0,,31-40,Q2
+944,Zone 2,25,38,Married,19,56,Did not complete high school,No,Female,Yes,No,No,Plus service,0,27605.10710517469,26792.26910689274,0.05679733829410394,31-40,Q3
+945,Zone 1,71,61,Married,19,155,Some college,No,Male,No,No,Yes,Plus service,0,28341.840986638734,27987.982388556586,0.014572549062575213,51+,Q4 (high)
+946,Zone 1,22,33,Married,13,119,Post-undergraduate degree,No,Female,Yes,Yes,No,Total service,1,24863.062455350573,0.0,,31-40,Q4 (high)
+947,Zone 1,46,48,Married,15,64,Some college,No,Male,No,No,Yes,Plus service,0,28156.20663982591,27569.185095681365,0.029268398403579754,41-50,Q3
+948,Zone 3,66,50,Married,2,333,Post-undergraduate degree,No,Male,No,Yes,No,E-service,0,26807.981018122387,26274.374654906005,0.07597617829196912,41-50,Q4 (high)
+949,Zone 1,69,58,Married,29,26,High school degree,No,Female,Yes,Yes,Yes,Total service,0,28077.23330455799,27416.94996406607,0.034810233570139015,51+,Q1 (low)
+950,Zone 2,38,49,Married,3,33,College degree,No,Male,No,Yes,No,E-service,0,26821.341883248657,26021.857641298608,0.08510399297081539,41-50,Q2
+951,Zone 3,16,35,Unmarried,7,46,Some college,No,Male,No,No,No,Basic service,0,23328.47114986315,22979.314082663914,0.199140241349694,31-40,Q2
+952,Zone 3,44,39,Married,8,41,High school degree,No,Male,Yes,Yes,Yes,Total service,0,24890.32990365054,24908.56227447984,0.12620088768904003,31-40,Q2
+953,Zone 1,50,50,Unmarried,24,31,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28161.79425149641,27571.92476229211,0.029200738141697546,41-50,Q2
+954,Zone 3,10,23,Unmarried,1,29,College degree,No,Female,Yes,Yes,Yes,Total service,0,17114.480732979027,18376.76398858158,0.3804914779601807,<=30,Q1 (low)
+955,Zone 2,7,41,Unmarried,6,94,High school degree,No,Male,Yes,No,Yes,Total service,0,26190.18545212023,25383.262660683977,0.10712480958309945,41-50,Q4 (high)
+956,Zone 3,71,48,Unmarried,25,288,Some college,No,Male,No,No,Yes,Basic service,0,27342.493026418248,26671.602423381788,0.06158381010465808,41-50,Q4 (high)
+957,Zone 3,16,39,Married,5,31,Did not complete high school,No,Female,No,No,No,Basic service,0,25495.83963448375,24634.43679997327,0.1361735776742331,31-40,Q2
+958,Zone 3,6,20,Unmarried,0,25,High school degree,No,Female,No,No,Yes,Plus service,0,23177.95860656904,22399.563456361848,0.22123199034952867,<=30,Q1 (low)
+959,Zone 2,46,55,Unmarried,24,269,High school degree,No,Male,No,No,Yes,Plus service,0,28236.27551494896,27740.323402782313,0.023197953953118966,51+,Q4 (high)
+960,Zone 3,51,49,Married,13,203,Some college,No,Male,Yes,No,Yes,Plus service,0,27778.0538814197,27002.170243148998,0.049596114184098594,41-50,Q4 (high)
+961,Zone 3,5,34,Unmarried,12,22,High school degree,No,Male,Yes,No,Yes,Basic service,1,21769.204448975386,0.0,,31-40,Q1 (low)
+962,Zone 2,49,54,Married,23,25,High school degree,No,Female,No,No,No,Basic service,0,28001.597706352168,27299.59992496432,0.03890839419494707,51+,Q1 (low)
+963,Zone 3,49,51,Married,14,222,Post-undergraduate degree,No,Male,No,Yes,No,E-service,0,27715.31828250202,26925.122502280374,0.052358534130265144,51+,Q4 (high)
+964,Zone 1,26,30,Married,4,76,Some college,No,Male,No,No,No,Basic service,0,23979.012814777507,23859.708830864503,0.16558833105746107,<=30,Q3
+965,Zone 3,22,39,Unmarried,4,55,High school degree,No,Female,Yes,Yes,Yes,Total service,1,21852.364293961095,0.0,,31-40,Q3
+966,Zone 3,51,45,Married,4,46,Some college,No,Male,Yes,Yes,Yes,Total service,0,25084.02900994369,25156.674672719615,0.1169801447722667,41-50,Q2
+967,Zone 1,19,27,Married,7,56,College degree,No,Male,Yes,Yes,Yes,Total service,1,22605.531484197843,0.0,,<=30,Q3
+968,Zone 1,9,36,Unmarried,1,79,Some college,No,Female,Yes,No,Yes,Plus service,1,23998.283609388196,0.0,,31-40,Q3
+969,Zone 3,15,25,Married,0,51,Some college,No,Female,No,No,No,Basic service,0,22146.513381266624,22129.373283813562,0.23195663684620416,<=30,Q3
+970,Zone 2,57,63,Unmarried,19,61,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28262.013525616603,27777.209020657563,0.02195952289966918,51+,Q3
+971,Zone 3,48,45,Unmarried,15,41,Did not complete high school,No,Female,No,No,No,Basic service,0,26140.970206045782,25665.59200245916,0.09822024780806848,41-50,Q2
+972,Zone 2,9,53,Married,20,50,High school degree,No,Female,No,No,No,Basic service,1,27865.24466289094,0.0,,51+,Q3
+973,Zone 1,61,52,Unmarried,21,82,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28134.74629219241,27510.112739471308,0.03146004257532187,51+,Q3
+974,Zone 3,72,53,Unmarried,34,108,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28325.82390542456,27932.305379479036,0.016535705932570366,51+,Q4 (high)
+975,Zone 3,57,60,Unmarried,20,14,High school degree,Yes,Female,No,No,Yes,Plus service,0,28240.632557790428,27726.18711230352,0.02376577213116582,51+,Q1 (low)
+976,Zone 2,57,51,Unmarried,10,46,Did not complete high school,No,Male,No,Yes,No,E-service,0,26650.54777334016,26090.250835229297,0.08267647866591077,51+,Q2
+977,Zone 1,37,60,Married,0,46,Did not complete high school,No,Male,No,No,Yes,Plus service,0,28042.280270283587,27386.438625018607,0.035684788526345046,51+,Q2
+978,Zone 3,45,51,Unmarried,13,146,College degree,No,Male,No,No,No,Basic service,0,26509.9521397009,25863.189031945665,0.09095937931168818,51+,Q4 (high)
+979,Zone 3,45,39,Married,15,36,Did not complete high school,No,Female,No,Yes,No,Basic service,0,23800.853682697125,24432.702973572643,0.14392449373808025,31-40,Q2
+980,Zone 2,55,44,Unmarried,24,83,Did not complete high school,No,Female,No,No,Yes,Plus service,0,28036.40860309092,27350.937842776282,0.0371101021257948,41-50,Q3
+981,Zone 2,24,27,Unmarried,2,17,Some college,No,Male,Yes,No,No,E-service,1,23593.876120587916,0.0,,<=30,Q1 (low)
+982,Zone 3,1,20,Unmarried,1,18,Some college,No,Male,Yes,Yes,No,Basic service,1,9177.235366705529,0.0,,<=30,Q1 (low)
+983,Zone 2,34,23,Married,3,24,Did not complete high school,No,Female,No,No,Yes,Plus service,0,25979.076684158626,25338.055074795142,0.11026153926367022,<=30,Q1 (low)
+984,Zone 3,14,37,Married,5,48,Some college,No,Female,No,No,No,Basic service,0,25230.877557846747,24371.697629040074,0.14598567845761945,31-40,Q3
+985,Zone 3,6,32,Unmarried,10,47,Did not complete high school,No,Male,No,No,Yes,Plus service,0,26495.487539455622,25782.770397104614,0.0920185140136186,31-40,Q2
+986,Zone 3,24,30,Unmarried,0,25,College degree,No,Male,Yes,Yes,Yes,Total service,1,18631.380890188124,0.0,,<=30,Q1 (low)
+987,Zone 2,3,26,Married,6,59,College degree,No,Female,Yes,No,Yes,Total service,1,25874.00574757076,0.0,,<=30,Q3
+988,Zone 1,4,30,Unmarried,1,45,College degree,No,Male,Yes,Yes,Yes,Total service,1,18925.794831149087,0.0,,<=30,Q2
+989,Zone 1,72,40,Married,19,163,College degree,No,Male,No,No,No,E-service,0,28192.183757645096,27611.229961891702,0.027901037524951766,31-40,Q4 (high)
+990,Zone 1,44,56,Unmarried,4,63,High school degree,No,Female,No,No,No,Plus service,1,27651.226721802188,0.0,,51+,Q3
+991,Zone 1,50,43,Unmarried,6,27,Some college,No,Male,No,No,Yes,Plus service,0,27026.47365460018,26289.159700784807,0.07540933671916339,41-50,Q1 (low)
+992,Zone 2,61,50,Married,16,190,High school degree,No,Female,No,Yes,Yes,E-service,0,27769.126553347807,27014.318623729705,0.04920628925768589,41-50,Q4 (high)
+993,Zone 1,34,52,Married,2,106,High school degree,No,Male,No,Yes,Yes,Plus service,0,26497.32365158539,25719.794697760102,0.09616327836266125,51+,Q4 (high)
+994,Zone 3,26,54,Married,30,26,Some college,No,Female,No,No,Yes,Total service,1,28381.57534675361,0.0,,51+,Q1 (low)
+995,Zone 1,15,46,Married,17,63,Post-undergraduate degree,No,Male,Yes,Yes,Yes,Total service,1,26849.97873710623,0.0,,41-50,Q3
+996,Zone 3,10,39,Unmarried,0,27,Some college,No,Female,No,No,No,Basic service,0,22526.98012544368,22036.8316736746,0.23554412680288606,31-40,Q1 (low)
+997,Zone 1,7,34,Unmarried,2,22,Post-undergraduate degree,No,Female,No,No,No,Basic service,0,21973.787341087533,21396.368344236762,0.26059073344586614,31-40,Q1 (low)
+998,Zone 3,67,59,Unmarried,40,944,Post-undergraduate degree,No,Female,Yes,Yes,Yes,Total service,0,28112.38578888934,27471.481810968064,0.032859148967299245,51+,Q4 (high)
+999,Zone 3,70,49,Unmarried,18,87,High school degree,No,Female,Yes,No,Yes,Plus service,0,27489.295216016366,26782.2294350508,0.05758869601959582,41-50,Q4 (high)
+1000,Zone 3,50,36,Married,7,39,Some college,No,Female,No,Yes,No,E-service,1,26018.061202535075,0.0,,31-40,Q2
